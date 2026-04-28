@@ -1,6 +1,6 @@
-"Games"
+﻿"Games"
 {
-    "tf"
+    "tf2classified"
     {
         "Signatures"
         {

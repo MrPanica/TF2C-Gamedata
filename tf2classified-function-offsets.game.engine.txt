@@ -1,0 +1,2955 @@
+﻿"Games"
+{
+    "tf2classified"
+    {
+        "Offsets"
+        {
+            "CBaseClient::ActivatePlayer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E8C0, byte_offset=448, symbol=_ZN11CBaseClient14ActivatePlayerEv
+                "linux64"  "56"
+            }
+            "CBaseClient::Clear()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4FE80, byte_offset=152, symbol=_ZN11CBaseClient5ClearEv
+                "linux64"  "19"
+            }
+            "CBaseClient::ClientPrintf(char const*, ...)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x50170, byte_offset=192, symbol=_ZN11CBaseClient12ClientPrintfEPKcz
+                "linux64"  "24"
+            }
+            "CBaseClient::Connect(char const*, int, INetChannel*, bool, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E920, byte_offset=88, symbol=_ZN11CBaseClient7ConnectEPKciP11INetChannelbi
+                "linux64"  "11"
+            }
+            "CBaseClient::ConnectionStart(INetChannel*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x50B20, byte_offset=344, symbol=_ZN11CBaseClient15ConnectionStartEP11INetChannel
+                "linux64"  "43"
+            }
+            "CBaseClient::DemoRestart()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E7B0, byte_offset=160, symbol=_ZN11CBaseClient11DemoRestartEv
+                "linux64"  "20"
+            }
+            "CBaseClient::Disconnect(char const*, ...)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4EB40, byte_offset=112, symbol=_ZN11CBaseClient10DisconnectEPKcz
+                "linux64"  "14"
+            }
+            "CBaseClient::ExecuteStringCommand(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4F6B0, byte_offset=176, symbol=_ZN11CBaseClient20ExecuteStringCommandEPKc
+                "linux64"  "22"
+            }
+            "CBaseClient::FillUserInfo(player_info_s&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4F120, byte_offset=376, symbol=_ZN11CBaseClient12FillUserInfoER13player_info_s
+                "linux64"  "47"
+            }
+            "CBaseClient::FireGameEvent(IGameEvent*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x50930, byte_offset=16, symbol=_ZN11CBaseClient13FireGameEventEP10IGameEvent
+                "linux64"  "2"
+            }
+            "CBaseClient::FreeBaselines()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4F750, byte_offset=472, symbol=_ZN11CBaseClient13FreeBaselinesEv
+                "linux64"  "59"
+            }
+            "CBaseClient::GetClientName() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x54720, byte_offset=48, symbol=_ZNK11CBaseClient13GetClientNameEv
+                "linux64"  "6"
+            }
+            "CBaseClient::GetDeltaFrame(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E720, byte_offset=408, symbol=_ZN11CBaseClient13GetDeltaFrameEi
+                "linux64"  "51"
+            }
+            "CBaseClient::GetMaxAckTickCount() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E800, byte_offset=168, symbol=_ZNK11CBaseClient18GetMaxAckTickCountEv
+                "linux64"  "21"
+            }
+            "CBaseClient::GetNetChannel()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x54740, byte_offset=56, symbol=_ZN11CBaseClient13GetNetChannelEv
+                "linux64"  "7"
+            }
+            "CBaseClient::GetNetworkID() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E7C0, byte_offset=40, symbol=_ZNK11CBaseClient12GetNetworkIDEv
+                "linux64"  "5"
+            }
+            "CBaseClient::GetNetworkIDString() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x52990, byte_offset=80, symbol=_ZNK11CBaseClient18GetNetworkIDStringEv
+                "linux64"  "10"
+            }
+            "CBaseClient::GetPlayerSlot() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x546E0, byte_offset=24, symbol=_ZNK11CBaseClient13GetPlayerSlotEv
+                "linux64"  "3"
+            }
+            "CBaseClient::GetRate() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E690, byte_offset=128, symbol=_ZNK11CBaseClient7GetRateEv
+                "linux64"  "16"
+            }
+            "CBaseClient::GetServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x54760, byte_offset=64, symbol=_ZN11CBaseClient9GetServerEv
+                "linux64"  "8"
+            }
+            "CBaseClient::GetUpdateRate() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E6F0, byte_offset=144, symbol=_ZNK11CBaseClient13GetUpdateRateEv
+                "linux64"  "18"
+            }
+            "CBaseClient::GetUserID() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x54700, byte_offset=32, symbol=_ZNK11CBaseClient9GetUserIDEv
+                "linux64"  "4"
+            }
+            "CBaseClient::GetUserSetting(char const*) const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E840, byte_offset=72, symbol=_ZNK11CBaseClient14GetUserSettingEPKc
+                "linux64"  "9"
+            }
+            "CBaseClient::IgnoreTempEntity(CEventInfo*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4EE00, byte_offset=480, symbol=_ZN11CBaseClient16IgnoreTempEntityEP10CEventInfo
+                "linux64"  "60"
+            }
+            "CBaseClient::Inactivate()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x50390, byte_offset=96, symbol=_ZN11CBaseClient10InactivateEv
+                "linux64"  "12"
+            }
+            "CBaseClient::IsActive() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x547C0, byte_offset=216, symbol=_ZNK11CBaseClient8IsActiveEv
+                "linux64"  "27"
+            }
+            "CBaseClient::IsConnected() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x54780, byte_offset=200, symbol=_ZNK11CBaseClient11IsConnectedEv
+                "linux64"  "25"
+            }
+            "CBaseClient::IsFakeClient() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x547E0, byte_offset=224, symbol=_ZNK11CBaseClient12IsFakeClientEv
+                "linux64"  "28"
+            }
+            "CBaseClient::IsHLTV() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x54800, byte_offset=232, symbol=_ZNK11CBaseClient6IsHLTVEv
+                "linux64"  "29"
+            }
+            "CBaseClient::IsHearingClient(int) const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x54840, byte_offset=248, symbol=_ZNK11CBaseClient15IsHearingClientEi
+                "linux64"  "31"
+            }
+            "CBaseClient::IsProximityHearingClient(int) const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x54860, byte_offset=256, symbol=_ZNK11CBaseClient24IsProximityHearingClientEi
+                "linux64"  "32"
+            }
+            "CBaseClient::IsReplay() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x54820, byte_offset=240, symbol=_ZNK11CBaseClient8IsReplayEv
+                "linux64"  "30"
+            }
+            "CBaseClient::IsSpawned() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x547A0, byte_offset=208, symbol=_ZNK11CBaseClient9IsSpawnedEv
+                "linux64"  "26"
+            }
+            "CBaseClient::IsSplitScreenUser() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x54880, byte_offset=272, symbol=_ZNK11CBaseClient17IsSplitScreenUserEv
+                "linux64"  "34"
+            }
+            "CBaseClient::ProcessBaselineAck(CLC_BaselineAck*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4F910, byte_offset=320, symbol=_ZN11CBaseClient18ProcessBaselineAckEP15CLC_BaselineAck
+                "linux64"  "40"
+            }
+            "CBaseClient::ProcessClientInfo(CLC_ClientInfo*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4F0F0, byte_offset=312, symbol=_ZN11CBaseClient17ProcessClientInfoEP14CLC_ClientInfo
+                "linux64"  "39"
+            }
+            "CBaseClient::ProcessCmdKeyValues(CLC_CmdKeyValues*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E830, byte_offset=336, symbol=_ZN11CBaseClient19ProcessCmdKeyValuesEP16CLC_CmdKeyValues
+                "linux64"  "42"
+            }
+            "CBaseClient::ProcessListenEvents(CLC_ListenEvents*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4EA60, byte_offset=328, symbol=_ZN11CBaseClient19ProcessListenEventsEP16CLC_ListenEvents
+                "linux64"  "41"
+            }
+            "CBaseClient::ProcessSetConVar(NET_SetConVar*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x52030, byte_offset=296, symbol=_ZN11CBaseClient16ProcessSetConVarEP13NET_SetConVar
+                "linux64"  "37"
+            }
+            "CBaseClient::ProcessSignonState(NET_SignonState*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4ED00, byte_offset=304, symbol=_ZN11CBaseClient18ProcessSignonStateEP15NET_SignonState
+                "linux64"  "38"
+            }
+            "CBaseClient::ProcessStringCmd(NET_StringCmd*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E790, byte_offset=288, symbol=_ZN11CBaseClient16ProcessStringCmdEP13NET_StringCmd
+                "linux64"  "36"
+            }
+            "CBaseClient::ProcessTick(NET_Tick*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E740, byte_offset=280, symbol=_ZN11CBaseClient11ProcessTickEP8NET_Tick
+                "linux64"  "35"
+            }
+            "CBaseClient::Reconnect()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x502C0, byte_offset=104, symbol=_ZN11CBaseClient9ReconnectEv
+                "linux64"  "13"
+            }
+            "CBaseClient::SendNetMsg(INetMessage&, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x53100, byte_offset=184, symbol=_ZN11CBaseClient10SendNetMsgER11INetMessageb
+                "linux64"  "23"
+            }
+            "CBaseClient::SendServerInfo()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x540C0, byte_offset=424, symbol=_ZN11CBaseClient14SendServerInfoEv
+                "linux64"  "53"
+            }
+            "CBaseClient::SendSignonData()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x50560, byte_offset=432, symbol=_ZN11CBaseClient14SendSignonDataEv
+                "linux64"  "54"
+            }
+            "CBaseClient::SendSnapshot(CClientFrame*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x53250, byte_offset=416, symbol=_ZN11CBaseClient12SendSnapshotEP12CClientFrame
+                "linux64"  "52"
+            }
+            "CBaseClient::SetMaxRoutablePayloadSize(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E7E0, byte_offset=264, symbol=_ZN11CBaseClient25SetMaxRoutablePayloadSizeEi
+                "linux64"  "33"
+            }
+            "CBaseClient::SetName(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x51220, byte_offset=456, symbol=_ZN11CBaseClient7SetNameEPKc
+                "linux64"  "57"
+            }
+            "CBaseClient::SetRate(int, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E660, byte_offset=120, symbol=_ZN11CBaseClient7SetRateEib
+                "linux64"  "15"
+            }
+            "CBaseClient::SetSignonState(int, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x50050, byte_offset=392, symbol=_ZN11CBaseClient14SetSignonStateEii
+                "linux64"  "49"
+            }
+            "CBaseClient::SetUpdateRate(int, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E6B0, byte_offset=136, symbol=_ZN11CBaseClient13SetUpdateRateEib
+                "linux64"  "17"
+            }
+            "CBaseClient::SetUserCVar(char const*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x522A0, byte_offset=464, symbol=_ZN11CBaseClient11SetUserCVarEPKcS1_
+                "linux64"  "58"
+            }
+            "CBaseClient::ShouldSendMessages()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4F360, byte_offset=360, symbol=_ZN11CBaseClient18ShouldSendMessagesEv
+                "linux64"  "45"
+            }
+            "CBaseClient::SpawnPlayer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x506B0, byte_offset=440, symbol=_ZN11CBaseClient11SpawnPlayerEv
+                "linux64"  "55"
+            }
+            "CBaseClient::UpdateAcknowledgedFramecount(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x525E0, byte_offset=352, symbol=_ZN11CBaseClient28UpdateAcknowledgedFramecountEi
+                "linux64"  "44"
+            }
+            "CBaseClient::UpdateSendState()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4F500, byte_offset=368, symbol=_ZN11CBaseClient15UpdateSendStateEv
+                "linux64"  "46"
+            }
+            "CBaseClient::UpdateUserSettings()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4FD00, byte_offset=384, symbol=_ZN11CBaseClient18UpdateUserSettingsEv
+                "linux64"  "48"
+            }
+            "CBaseClient::WriteGameSounds(bf_write&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClient, vtable_addr=0x2726E0, target=0x4E730, byte_offset=400, symbol=_ZN11CBaseClient15WriteGameSoundsER8bf_write
+                "linux64"  "50"
+            }
+            "CBaseClientState::CheckForResend()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x55690, byte_offset=312, symbol=_ZN16CBaseClientState14CheckForResendEv
+                "linux64"  "39"
+            }
+            "CBaseClientState::Clear()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x5A710, byte_offset=248, symbol=_ZN16CBaseClientState5ClearEv
+                "linux64"  "31"
+            }
+            "CBaseClientState::Connect(char const*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x5B400, byte_offset=264, symbol=_ZN16CBaseClientState7ConnectEPKcS1_
+                "linux64"  "33"
+            }
+            "CBaseClientState::ConnectionClosing(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x555C0, byte_offset=24, symbol=_ZN16CBaseClientState17ConnectionClosingEPKc
+                "linux64"  "3"
+            }
+            "CBaseClientState::ConnectionCrashed(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x554F0, byte_offset=32, symbol=_ZN16CBaseClientState17ConnectionCrashedEPKc
+                "linux64"  "4"
+            }
+            "CBaseClientState::ConnectionStart(INetChannel*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x58740, byte_offset=16, symbol=_ZN16CBaseClientState15ConnectionStartEP11INetChannel
+                "linux64"  "2"
+            }
+            "CBaseClientState::Disconnect(char const*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x554B0, byte_offset=280, symbol=_ZN16CBaseClientState10DisconnectEPKcb
+                "linux64"  "35"
+            }
+            "CBaseClientState::FileDenied(char const*, unsigned int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x54F60, byte_offset=72, symbol=_ZN16CBaseClientState10FileDeniedEPKcj
+                "linux64"  "9"
+            }
+            "CBaseClientState::FileReceived(char const*, unsigned int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x54F50, byte_offset=64, symbol=_ZN16CBaseClientState12FileReceivedEPKcj
+                "linux64"  "8"
+            }
+            "CBaseClientState::FileRequested(char const*, unsigned int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x54F70, byte_offset=56, symbol=_ZN16CBaseClientState13FileRequestedEPKcj
+                "linux64"  "7"
+            }
+            "CBaseClientState::FileSent(char const*, unsigned int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x54FD0, byte_offset=80, symbol=_ZN16CBaseClientState8FileSentEPKcj
+                "linux64"  "10"
+            }
+            "CBaseClientState::FullConnect(netadr_s&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x55120, byte_offset=256, symbol=_ZN16CBaseClientState11FullConnectER8netadr_s
+                "linux64"  "32"
+            }
+            "CBaseClientState::GetCDKeyHash()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x5B520, byte_offset=296, symbol=_ZN16CBaseClientState12GetCDKeyHashEv
+                "linux64"  "37"
+            }
+            "CBaseClientState::GetClientName()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x5B560, byte_offset=352, symbol=_ZN16CBaseClientState13GetClientNameEv
+                "linux64"  "44"
+            }
+            "CBaseClientState::GetConnectionRetryNumber() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x5B550, byte_offset=344, symbol=_ZNK16CBaseClientState24GetConnectionRetryNumberEv
+                "linux64"  "43"
+            }
+            "CBaseClientState::GetDemoProtocolVersion() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x54E60, byte_offset=240, symbol=_ZNK16CBaseClientState22GetDemoProtocolVersionEv
+                "linux64"  "30"
+            }
+            "CBaseClientState::HookClientStringTable(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x5B540, byte_offset=328, symbol=_ZN16CBaseClientState21HookClientStringTableEPKc
+                "linux64"  "41"
+            }
+            "CBaseClientState::InstallStringTableCallback(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x5B530, byte_offset=320, symbol=_ZN16CBaseClientState26InstallStringTableCallbackEPKc
+                "linux64"  "40"
+            }
+            "CBaseClientState::LinkClasses()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x552B0, byte_offset=336, symbol=_ZN16CBaseClientState11LinkClassesEv
+                "linux64"  "42"
+            }
+            "CBaseClientState::PacketEnd()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x5B510, byte_offset=48, symbol=_ZN16CBaseClientState9PacketEndEv
+                "linux64"  "6"
+            }
+            "CBaseClientState::PacketStart(int, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x5B500, byte_offset=40, symbol=_ZN16CBaseClientState11PacketStartEii
+                "linux64"  "5"
+            }
+            "CBaseClientState::ProcessClassInfo(SVC_ClassInfo*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x58340, byte_offset=152, symbol=_ZN16CBaseClientState16ProcessClassInfoEP13SVC_ClassInfo
+                "linux64"  "19"
+            }
+            "CBaseClientState::ProcessCmdKeyValues(SVC_CmdKeyValues*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x54E70, byte_offset=224, symbol=_ZN16CBaseClientState19ProcessCmdKeyValuesEP16SVC_CmdKeyValues
+                "linux64"  "28"
+            }
+            "CBaseClientState::ProcessConnectionlessPacket(netpacket_s*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x56B10, byte_offset=88, symbol=_ZN16CBaseClientState27ProcessConnectionlessPacketEP11netpacket_s
+                "linux64"  "11"
+            }
+            "CBaseClientState::ProcessCreateStringTable(SVC_CreateStringTable*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x574F0, byte_offset=168, symbol=_ZN16CBaseClientState24ProcessCreateStringTableEP21SVC_CreateStringTable
+                "linux64"  "21"
+            }
+            "CBaseClientState::ProcessGameEventList(SVC_GameEventList*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x56730, byte_offset=208, symbol=_ZN16CBaseClientState20ProcessGameEventListEP17SVC_GameEventList
+                "linux64"  "26"
+            }
+            "CBaseClientState::ProcessGetCvarValue(SVC_GetCvarValue*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x59330, byte_offset=216, symbol=_ZN16CBaseClientState19ProcessGetCvarValueEP16SVC_GetCvarValue
+                "linux64"  "27"
+            }
+            "CBaseClientState::ProcessMenu(SVC_Menu*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x55A70, byte_offset=200, symbol=_ZN16CBaseClientState11ProcessMenuEP8SVC_Menu
+                "linux64"  "25"
+            }
+            "CBaseClientState::ProcessPacketEntities(SVC_PacketEntities*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x579B0, byte_offset=192, symbol=_ZN16CBaseClientState21ProcessPacketEntitiesEP18SVC_PacketEntities
+                "linux64"  "24"
+            }
+            "CBaseClientState::ProcessPrint(SVC_Print*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x56360, byte_offset=128, symbol=_ZN16CBaseClientState12ProcessPrintEP9SVC_Print
+                "linux64"  "16"
+            }
+            "CBaseClientState::ProcessSendTable(SVC_SendTable*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x56540, byte_offset=144, symbol=_ZN16CBaseClientState16ProcessSendTableEP13SVC_SendTable
+                "linux64"  "18"
+            }
+            "CBaseClientState::ProcessServerInfo(SVC_ServerInfo*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x5A8A0, byte_offset=136, symbol=_ZN16CBaseClientState17ProcessServerInfoEP14SVC_ServerInfo
+                "linux64"  "17"
+            }
+            "CBaseClientState::ProcessSetConVar(NET_SetConVar*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x58030, byte_offset=112, symbol=_ZN16CBaseClientState16ProcessSetConVarEP13NET_SetConVar
+                "linux64"  "14"
+            }
+            "CBaseClientState::ProcessSetPause(SVC_SetPause*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x55C30, byte_offset=160, symbol=_ZN16CBaseClientState15ProcessSetPauseEP12SVC_SetPause
+                "linux64"  "20"
+            }
+            "CBaseClientState::ProcessSetPauseTimed(SVC_SetPauseTimed*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x55DF0, byte_offset=232, symbol=_ZN16CBaseClientState20ProcessSetPauseTimedEP17SVC_SetPauseTimed
+                "linux64"  "29"
+            }
+            "CBaseClientState::ProcessSetView(SVC_SetView*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x55FD0, byte_offset=184, symbol=_ZN16CBaseClientState14ProcessSetViewEP11SVC_SetView
+                "linux64"  "23"
+            }
+            "CBaseClientState::ProcessSignonState(NET_SignonState*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x56190, byte_offset=120, symbol=_ZN16CBaseClientState18ProcessSignonStateEP15NET_SignonState
+                "linux64"  "15"
+            }
+            "CBaseClientState::ProcessStringCmd(NET_StringCmd*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x57E20, byte_offset=104, symbol=_ZN16CBaseClientState16ProcessStringCmdEP13NET_StringCmd
+                "linux64"  "13"
+            }
+            "CBaseClientState::ProcessTick(NET_Tick*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x57C10, byte_offset=96, symbol=_ZN16CBaseClientState11ProcessTickEP8NET_Tick
+                "linux64"  "12"
+            }
+            "CBaseClientState::ProcessUpdateStringTable(SVC_UpdateStringTable*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x56900, byte_offset=176, symbol=_ZN16CBaseClientState24ProcessUpdateStringTableEP21SVC_UpdateStringTable
+                "linux64"  "22"
+            }
+            "CBaseClientState::RunFrame()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x58FF0, byte_offset=304, symbol=_ZN16CBaseClientState8RunFrameEv
+                "linux64"  "38"
+            }
+            "CBaseClientState::SendConnectPacket(int, int, unsigned long long, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x59BC0, byte_offset=288, symbol=_ZN16CBaseClientState17SendConnectPacketEiiyb
+                "linux64"  "36"
+            }
+            "CBaseClientState::SetSignonState(int, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseClientState, vtable_addr=0x272B30, target=0x54FE0, byte_offset=272, symbol=_ZN16CBaseClientState14SetSignonStateEii
+                "linux64"  "34"
+            }
+            "CBaseServer::BroadcastMessage(INetMessage&, IRecipientFilter&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAEF20, byte_offset=280, symbol=_ZN11CBaseServer16BroadcastMessageER11INetMessageR16IRecipientFilter
+                "linux64"  "35"
+            }
+            "CBaseServer::BroadcastMessage(INetMessage&, bool, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAF200, byte_offset=272, symbol=_ZN11CBaseServer16BroadcastMessageER11INetMessagebb
+                "linux64"  "34"
+            }
+            "CBaseServer::BroadcastPrintf(char const*, ...)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB0840, byte_offset=304, symbol=_ZN11CBaseServer15BroadcastPrintfEPKcz
+                "linux64"  "38"
+            }
+            "CBaseServer::CalculateCPUUsage()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB04E0, byte_offset=512, symbol=_ZN11CBaseServer17CalculateCPUUsageEv
+                "linux64"  "64"
+            }
+            "CBaseServer::CheckChallengeNr(netadr_s&, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE8C0, byte_offset=472, symbol=_ZN11CBaseServer16CheckChallengeNrER8netadr_si
+                "linux64"  "59"
+            }
+            "CBaseServer::CheckChallengeType(CBaseClient*, int, netadr_s&, int, char const*, int, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAED50, byte_offset=480, symbol=_ZN11CBaseServer18CheckChallengeTypeEP11CBaseClientiR8netadr_siPKcii
+                "linux64"  "60"
+            }
+            "CBaseServer::CheckIPRestrictions(netadr_s const&, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE9A0, byte_offset=408, symbol=_ZN11CBaseServer19CheckIPRestrictionsERK8netadr_si
+                "linux64"  "51"
+            }
+            "CBaseServer::CheckPassword(netadr_s&, char const*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAFCB0, byte_offset=488, symbol=_ZN11CBaseServer13CheckPasswordER8netadr_sPKcS3_
+                "linux64"  "61"
+            }
+            "CBaseServer::CheckProtocol(netadr_s&, int, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE870, byte_offset=464, symbol=_ZN11CBaseServer13CheckProtocolER8netadr_sii
+                "linux64"  "58"
+            }
+            "CBaseServer::Clear()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAFDA0, byte_offset=344, symbol=_ZN11CBaseServer5ClearEv
+                "linux64"  "43"
+            }
+            "CBaseServer::ConnectClient(netadr_s&, int, int, int, int, char const*, char const*, char const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB11E0, byte_offset=416, symbol=_ZN11CBaseServer13ConnectClientER8netadr_siiiiPKcS3_S3_i
+                "linux64"  "52"
+            }
+            "CBaseServer::CreateFakeClient(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB0E70, byte_offset=360, symbol=_ZN11CBaseServer16CreateFakeClientEPKc
+                "linux64"  "45"
+            }
+            "CBaseServer::CreateNewClient(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB5BD0, byte_offset=432, symbol=_ZN11CBaseServer15CreateNewClientEi
+                "linux64"  "54"
+            }
+            "CBaseServer::DisconnectClient(IClient*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE610, byte_offset=288, symbol=_ZN11CBaseServer16DisconnectClientEP7IClientPKc
+                "linux64"  "36"
+            }
+            "CBaseServer::FillServerInfo(SVC_ServerInfo&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAFA80, byte_offset=384, symbol=_ZN11CBaseServer14FillServerInfoER14SVC_ServerInfo
+                "linux64"  "48"
+            }
+            "CBaseServer::FinishCertificateCheck(netadr_s&, int, char const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB5BE0, byte_offset=440, symbol=_ZN11CBaseServer22FinishCertificateCheckER8netadr_siPKci
+                "linux64"  "55"
+            }
+            "CBaseServer::GetCPUUsage()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x97F00, byte_offset=296, symbol=_ZN11CBaseServer11GetCPUUsageEv
+                "linux64"  "37"
+            }
+            "CBaseServer::GetChallengeNr(netadr_s&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE690, byte_offset=448, symbol=_ZN11CBaseServer14GetChallengeNrER8netadr_s
+                "linux64"  "56"
+            }
+            "CBaseServer::GetChallengeType(netadr_s&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE5E0, byte_offset=456, symbol=_ZN11CBaseServer16GetChallengeTypeER8netadr_s
+                "linux64"  "57"
+            }
+            "CBaseServer::GetClassBits() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x97EF0, byte_offset=152, symbol=_ZNK11CBaseServer12GetClassBitsEv
+                "linux64"  "19"
+            }
+            "CBaseServer::GetClient(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x548A0, byte_offset=56, symbol=_ZN11CBaseServer9GetClientEi
+                "linux64"  "7"
+            }
+            "CBaseServer::GetClientCount() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x548C0, byte_offset=64, symbol=_ZNK11CBaseServer14GetClientCountEv
+                "linux64"  "8"
+            }
+            "CBaseServer::GetFreeClient(netadr_s&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB3A00, byte_offset=424, symbol=_ZN11CBaseServer13GetFreeClientER8netadr_s
+                "linux64"  "53"
+            }
+            "CBaseServer::GetLocalUDPPort() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x980C0, byte_offset=88, symbol=_ZNK11CBaseServer15GetLocalUDPPortEv
+                "linux64"  "11"
+            }
+            "CBaseServer::GetMapName() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x548F0, byte_offset=128, symbol=_ZNK11CBaseServer10GetMapNameEv
+                "linux64"  "16"
+            }
+            "CBaseServer::GetMaxClients() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x54890, byte_offset=48, symbol=_ZNK11CBaseServer13GetMaxClientsEv
+                "linux64"  "6"
+            }
+            "CBaseServer::GetName() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAF8E0, byte_offset=120, symbol=_ZNK11CBaseServer7GetNameEv
+                "linux64"  "15"
+            }
+            "CBaseServer::GetNetStats(float&, float&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAF430, byte_offset=160, symbol=_ZN11CBaseServer11GetNetStatsERfS0_
+                "linux64"  "20"
+            }
+            "CBaseServer::GetNumClasses() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x97EE0, byte_offset=144, symbol=_ZNK11CBaseServer13GetNumClassesEv
+                "linux64"  "18"
+            }
+            "CBaseServer::GetNumClients() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAF390, byte_offset=24, symbol=_ZNK11CBaseServer13GetNumClientsEv
+                "linux64"  "3"
+            }
+            "CBaseServer::GetNumFakeClients() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAED90, byte_offset=40, symbol=_ZNK11CBaseServer17GetNumFakeClientsEv
+                "linux64"  "5"
+            }
+            "CBaseServer::GetNumPlayers()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB0310, byte_offset=168, symbol=_ZN11CBaseServer13GetNumPlayersEv
+                "linux64"  "21"
+            }
+            "CBaseServer::GetNumProxies() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAEE10, byte_offset=32, symbol=_ZNK11CBaseServer13GetNumProxiesEv
+                "linux64"  "4"
+            }
+            "CBaseServer::GetPassword() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAF910, byte_offset=248, symbol=_ZNK11CBaseServer11GetPasswordEv
+                "linux64"  "31"
+            }
+            "CBaseServer::GetPlayerInfo(int, player_info_s*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB03B0, byte_offset=176, symbol=_ZN11CBaseServer13GetPlayerInfoEiP13player_info_s
+                "linux64"  "22"
+            }
+            "CBaseServer::GetPublicAddress() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAF7E0, byte_offset=72, symbol=_ZNK11CBaseServer16GetPublicAddressEv
+                "linux64"  "9"
+            }
+            "CBaseServer::GetSpawnCount() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x54900, byte_offset=136, symbol=_ZNK11CBaseServer13GetSpawnCountEv
+                "linux64"  "17"
+            }
+            "CBaseServer::GetTick() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x548D0, byte_offset=104, symbol=_ZNK11CBaseServer7GetTickEv
+                "linux64"  "13"
+            }
+            "CBaseServer::GetTickInterval() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x548E0, byte_offset=112, symbol=_ZNK11CBaseServer15GetTickIntervalEv
+                "linux64"  "14"
+            }
+            "CBaseServer::GetTime() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE5F0, byte_offset=96, symbol=_ZNK11CBaseServer7GetTimeEv
+                "linux64"  "12"
+            }
+            "CBaseServer::Init(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE720, byte_offset=336, symbol=_ZN11CBaseServer4InitEb
+                "linux64"  "42"
+            }
+            "CBaseServer::IsActive() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x8C280, byte_offset=184, symbol=_ZNK11CBaseServer8IsActiveEv
+                "linux64"  "23"
+            }
+            "CBaseServer::IsDedicated() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x97F20, byte_offset=200, symbol=_ZNK11CBaseServer11IsDedicatedEv
+                "linux64"  "25"
+            }
+            "CBaseServer::IsHLTV() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x97F50, byte_offset=232, symbol=_ZNK11CBaseServer6IsHLTVEv
+                "linux64"  "29"
+            }
+            "CBaseServer::IsLoading() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x97F10, byte_offset=192, symbol=_ZNK11CBaseServer9IsLoadingEv
+                "linux64"  "24"
+            }
+            "CBaseServer::IsMultiplayer() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x97F40, byte_offset=216, symbol=_ZNK11CBaseServer13IsMultiplayerEv
+                "linux64"  "27"
+            }
+            "CBaseServer::IsPausable() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB5BB0, byte_offset=224, symbol=_ZNK11CBaseServer10IsPausableEv
+                "linux64"  "28"
+            }
+            "CBaseServer::IsPaused() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x97F30, byte_offset=208, symbol=_ZNK11CBaseServer8IsPausedEv
+                "linux64"  "26"
+            }
+            "CBaseServer::IsReplay() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x97F60, byte_offset=240, symbol=_ZNK11CBaseServer8IsReplayEv
+                "linux64"  "30"
+            }
+            "CBaseServer::IsUsingFakeIP() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE5D0, byte_offset=80, symbol=_ZNK11CBaseServer13IsUsingFakeIPEv
+                "linux64"  "10"
+            }
+            "CBaseServer::ProcessConnectionlessPacket(netpacket_s*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB2E20, byte_offset=16, symbol=_ZN11CBaseServer27ProcessConnectionlessPacketEP11netpacket_s
+                "linux64"  "2"
+            }
+            "CBaseServer::RejectConnection(netadr_s const&, int, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE7B0, byte_offset=400, symbol=_ZN11CBaseServer16RejectConnectionERK8netadr_siPKc
+                "linux64"  "50"
+            }
+            "CBaseServer::RemoveClientFromGame(CBaseClient*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB5BC0, byte_offset=368, symbol=_ZN11CBaseServer20RemoveClientFromGameEP11CBaseClient
+                "linux64"  "46"
+            }
+            "CBaseServer::ReplyChallenge(netadr_s&, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB00E0, byte_offset=496, symbol=_ZN11CBaseServer14ReplyChallengeER8netadr_si
+                "linux64"  "62"
+            }
+            "CBaseServer::ReplyServerChallenge(netadr_s&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAFFE0, byte_offset=504, symbol=_ZN11CBaseServer20ReplyServerChallengeER8netadr_s
+                "linux64"  "63"
+            }
+            "CBaseServer::SendClientMessages(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB0970, byte_offset=376, symbol=_ZN11CBaseServer18SendClientMessagesEb
+                "linux64"  "47"
+            }
+            "CBaseServer::SetMaxClients(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE650, byte_offset=312, symbol=_ZN11CBaseServer13SetMaxClientsEi
+                "linux64"  "39"
+            }
+            "CBaseServer::SetPassword(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE6F0, byte_offset=264, symbol=_ZN11CBaseServer11SetPasswordEPKc
+                "linux64"  "33"
+            }
+            "CBaseServer::SetPaused(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB0760, byte_offset=256, symbol=_ZN11CBaseServer9SetPausedEb
+                "linux64"  "32"
+            }
+            "CBaseServer::ShouldUpdateMasterServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAE630, byte_offset=520, symbol=_ZN11CBaseServer24ShouldUpdateMasterServerEv
+                "linux64"  "65"
+            }
+            "CBaseServer::Shutdown()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAF580, byte_offset=352, symbol=_ZN11CBaseServer8ShutdownEv
+                "linux64"  "44"
+            }
+            "CBaseServer::UpdateMasterServerPlayers()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB5BF0, byte_offset=528, symbol=_ZN11CBaseServer25UpdateMasterServerPlayersEv
+                "linux64"  "66"
+            }
+            "CBaseServer::UserInfoChanged(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAF710, byte_offset=392, symbol=_ZN11CBaseServer15UserInfoChangedEi
+                "linux64"  "49"
+            }
+            "CBaseServer::WriteDeltaEntities(CBaseClient*, CClientFrame*, CClientFrame*, bf_write&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0x9D730, byte_offset=320, symbol=_ZN11CBaseServer18WriteDeltaEntitiesEP11CBaseClientP12CClientFrameS3_R8bf_write
+                "linux64"  "40"
+            }
+            "CBaseServer::WriteTempEntities(CBaseClient*, CFrameSnapshot*, CFrameSnapshot*, bf_write&, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xB3C60, byte_offset=328, symbol=_ZN11CBaseServer17WriteTempEntitiesEP11CBaseClientP14CFrameSnapshotS3_R8bf_writei
+                "linux64"  "41"
+            }
+            "CBaseServer::~CBaseServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAF980, byte_offset=0, symbol=_ZN11CBaseServerD1Ev
+                "linux64"  "0"
+            }
+            "CBaseServer::~CBaseServer() [vtable: CBaseServer]"
+            {
+                "library"  "engine"
+                // linux64: vtable=CBaseServer, vtable_addr=0x2740F8, target=0xAFA00, byte_offset=8, symbol=_ZN11CBaseServerD0Ev
+                "linux64"  "1"
+            }
+            "CDedicatedServerAPI::AddConsoleText(char*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CDedicatedServerAPI, vtable_addr=0x2707D8, target=0x17C7E0, byte_offset=64, symbol=_ZN19CDedicatedServerAPI14AddConsoleTextEPc
+                "linux64"  "8"
+            }
+            "CDedicatedServerAPI::Connect(void* (*)(char const*, int*))"
+            {
+                "library"  "engine"
+                // linux64: vtable=CDedicatedServerAPI, vtable_addr=0x2707D8, target=0x17CBA0, byte_offset=0, symbol=_ZN19CDedicatedServerAPI7ConnectEPFPvPKcPiE
+                "linux64"  "0"
+            }
+            "CDedicatedServerAPI::Disconnect()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CDedicatedServerAPI, vtable_addr=0x2707D8, target=0x17C850, byte_offset=8, symbol=_ZN19CDedicatedServerAPI10DisconnectEv
+                "linux64"  "1"
+            }
+            "CDedicatedServerAPI::ModInit(ModInfo_t&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CDedicatedServerAPI, vtable_addr=0x2707D8, target=0x17D3C0, byte_offset=40, symbol=_ZN19CDedicatedServerAPI7ModInitER9ModInfo_t
+                "linux64"  "5"
+            }
+            "CDedicatedServerAPI::ModShutdown()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CDedicatedServerAPI, vtable_addr=0x2707D8, target=0x17D8D0, byte_offset=48, symbol=_ZN19CDedicatedServerAPI11ModShutdownEv
+                "linux64"  "6"
+            }
+            "CDedicatedServerAPI::QueryInterface(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CDedicatedServerAPI, vtable_addr=0x2707D8, target=0x17C7C0, byte_offset=16, symbol=_ZN19CDedicatedServerAPI14QueryInterfaceEPKc
+                "linux64"  "2"
+            }
+            "CDedicatedServerAPI::RunFrame()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CDedicatedServerAPI, vtable_addr=0x2707D8, target=0x17C810, byte_offset=56, symbol=_ZN19CDedicatedServerAPI8RunFrameEv
+                "linux64"  "7"
+            }
+            "CDedicatedServerAPI::UpdateHostname(char*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CDedicatedServerAPI, vtable_addr=0x2707D8, target=0x17DA90, byte_offset=80, symbol=_ZN19CDedicatedServerAPI14UpdateHostnameEPci
+                "linux64"  "10"
+            }
+            "CDedicatedServerAPI::UpdateStatus(float*, int*, int*, char*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CDedicatedServerAPI, vtable_addr=0x2707D8, target=0x17C7F0, byte_offset=72, symbol=_ZN19CDedicatedServerAPI12UpdateStatusEPfPiS1_Pci
+                "linux64"  "9"
+            }
+            "CEngineSoundServer::CreateOutputStream(unsigned int, unsigned int, unsigned int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x191000, byte_offset=168, symbol=_ZN18CEngineSoundServer18CreateOutputStreamEjjj
+                "linux64"  "21"
+            }
+            "CEngineSoundServer::DestroyOutputStream(IAudioOutputStream*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x191010, byte_offset=176, symbol=_ZN18CEngineSoundServer19DestroyOutputStreamEP18IAudioOutputStream
+                "linux64"  "22"
+            }
+            "CEngineSoundServer::EmitAmbientSound(char const*, float, int, int, float)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190030, byte_offset=88, symbol=_ZN18CEngineSoundServer16EmitAmbientSoundEPKcfiif
+                "linux64"  "11"
+            }
+            "CEngineSoundServer::EmitSentenceByIndex(IRecipientFilter&, int, int, int, float, soundlevel_t, int, int, int, Vector const*, Vector const*, CUtlVector<Vector, CUtlMemory<Vector, int> >*, bool, float, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x1901E0, byte_offset=48, symbol=_ZN18CEngineSoundServer19EmitSentenceByIndexER16IRecipientFilteriiif12soundlevel_tiiiPK6VectorS5_P10CUtlVectorIS3_10CUtlMemoryIS3_iEEbfi
+                "linux64"  "6"
+            }
+            "CEngineSoundServer::EmitSound(IRecipientFilter&, int, int, char const*, float, float, int, int, int, Vector const*, Vector const*, CUtlVector<Vector, CUtlMemory<Vector, int> >*, bool, float, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190330, byte_offset=32, symbol=_ZN18CEngineSoundServer9EmitSoundER16IRecipientFilteriiPKcffiiiPK6VectorS6_P10CUtlVectorIS4_10CUtlMemoryIS4_iEEbfi
+                "linux64"  "4"
+            }
+            "CEngineSoundServer::EmitSound(IRecipientFilter&, int, int, char const*, float, soundlevel_t, int, int, int, Vector const*, Vector const*, CUtlVector<Vector, CUtlMemory<Vector, int> >*, bool, float, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x1906C0, byte_offset=40, symbol=_ZN18CEngineSoundServer9EmitSoundER16IRecipientFilteriiPKcf12soundlevel_tiiiPK6VectorS7_P10CUtlVectorIS5_10CUtlMemoryIS5_iEEbfi
+                "linux64"  "5"
+            }
+            "CEngineSoundServer::ExtraUpdate()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x191030, byte_offset=192, symbol=_ZN18CEngineSoundServer11ExtraUpdateEv
+                "linux64"  "24"
+            }
+            "CEngineSoundServer::GetActiveSounds(CUtlVector<SndInfo_t, CUtlMemory<SndInfo_t, int> >&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x191040, byte_offset=136, symbol=_ZN18CEngineSoundServer15GetActiveSoundsER10CUtlVectorI9SndInfo_t10CUtlMemoryIS1_iEE
+                "linux64"  "17"
+            }
+            "CEngineSoundServer::GetDistGainFromSoundLevel(soundlevel_t, float)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190060, byte_offset=96, symbol=_ZN18CEngineSoundServer25GetDistGainFromSoundLevelE12soundlevel_tf
+                "linux64"  "12"
+            }
+            "CEngineSoundServer::GetGuidForLastSoundEmitted()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x191090, byte_offset=104, symbol=_ZN18CEngineSoundServer26GetGuidForLastSoundEmittedEv
+                "linux64"  "13"
+            }
+            "CEngineSoundServer::GetSoundDuration(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190050, byte_offset=24, symbol=_ZN18CEngineSoundServer16GetSoundDurationEPKc
+                "linux64"  "3"
+            }
+            "CEngineSoundServer::IsSoundPrecached(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190070, byte_offset=8, symbol=_ZN18CEngineSoundServer16IsSoundPrecachedEPKc
+                "linux64"  "1"
+            }
+            "CEngineSoundServer::IsSoundStillPlaying(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x191070, byte_offset=112, symbol=_ZN18CEngineSoundServer19IsSoundStillPlayingEi
+                "linux64"  "14"
+            }
+            "CEngineSoundServer::ManualUpdate(AudioState_t const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x191020, byte_offset=184, symbol=_ZN18CEngineSoundServer12ManualUpdateEPK12AudioState_t
+                "linux64"  "23"
+            }
+            "CEngineSoundServer::NotifyBeginMoviePlayback()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190FE0, byte_offset=152, symbol=_ZN18CEngineSoundServer24NotifyBeginMoviePlaybackEv
+                "linux64"  "19"
+            }
+            "CEngineSoundServer::NotifyEndMoviePlayback()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190FF0, byte_offset=160, symbol=_ZN18CEngineSoundServer22NotifyEndMoviePlaybackEv
+                "linux64"  "20"
+            }
+            "CEngineSoundServer::PrecacheSentenceGroup(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x1910B0, byte_offset=144, symbol=_ZN18CEngineSoundServer21PrecacheSentenceGroupEPKc
+                "linux64"  "18"
+            }
+            "CEngineSoundServer::PrecacheSound(char const*, bool, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190100, byte_offset=0, symbol=_ZN18CEngineSoundServer13PrecacheSoundEPKcbb
+                "linux64"  "0"
+            }
+            "CEngineSoundServer::PrefetchSound(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190ED0, byte_offset=16, symbol=_ZN18CEngineSoundServer13PrefetchSoundEPKc
+                "linux64"  "2"
+            }
+            "CEngineSoundServer::SetPlayerDSP(IRecipientFilter&, int, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190DE0, byte_offset=80, symbol=_ZN18CEngineSoundServer12SetPlayerDSPER16IRecipientFilterib
+                "linux64"  "10"
+            }
+            "CEngineSoundServer::SetRoomType(IRecipientFilter&, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190D10, byte_offset=72, symbol=_ZN18CEngineSoundServer11SetRoomTypeER16IRecipientFilteri
+                "linux64"  "9"
+            }
+            "CEngineSoundServer::SetVolumeByGuid(int, float)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x191050, byte_offset=128, symbol=_ZN18CEngineSoundServer15SetVolumeByGuidEif
+                "linux64"  "16"
+            }
+            "CEngineSoundServer::StopAllSounds(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190020, byte_offset=64, symbol=_ZN18CEngineSoundServer13StopAllSoundsEb
+                "linux64"  "8"
+            }
+            "CEngineSoundServer::StopSound(int, int, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190AC0, byte_offset=56, symbol=_ZN18CEngineSoundServer9StopSoundEiiPKc
+                "linux64"  "7"
+            }
+            "CEngineSoundServer::StopSoundByGuid(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x191060, byte_offset=120, symbol=_ZN18CEngineSoundServer15StopSoundByGuidEi
+                "linux64"  "15"
+            }
+            "CEngineSoundServer::~CEngineSoundServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190010, byte_offset=200, symbol=_ZN18CEngineSoundServerD1Ev
+                "linux64"  "25"
+            }
+            "CEngineSoundServer::~CEngineSoundServer() [vtable: CEngineSoundServer]"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineSoundServer, vtable_addr=0x270BC8, target=0x190040, byte_offset=208, symbol=_ZN18CEngineSoundServerD0Ev
+                "linux64"  "26"
+            }
+            "CEngineTraceServer::GetCollideable(IHandleEntity*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineTraceServer, vtable_addr=0x26D3B0, target=0xFBF00, byte_offset=88, symbol=_ZN18CEngineTraceServer14GetCollideableEP13IHandleEntity
+                "linux64"  "11"
+            }
+            "CEngineTraceServer::GetWorldCollideable()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineTraceServer, vtable_addr=0x26D3B0, target=0xFB860, byte_offset=152, symbol=_ZN18CEngineTraceServer19GetWorldCollideableEv
+                "linux64"  "19"
+            }
+            "CEngineTraceServer::HandleEntityToCollideable(IHandleEntity*, ICollideable**, char const**)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineTraceServer, vtable_addr=0x26D3B0, target=0xFBF50, byte_offset=144, symbol=_ZN18CEngineTraceServer25HandleEntityToCollideableEP13IHandleEntityPP12ICollideablePPKc
+                "linux64"  "18"
+            }
+            "CEngineTraceServer::SetTraceEntity(ICollideable*, CGameTrace*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineTraceServer, vtable_addr=0x26D3B0, target=0xFC4F0, byte_offset=160, symbol=_ZN18CEngineTraceServer14SetTraceEntityEP12ICollideableP10CGameTrace
+                "linux64"  "20"
+            }
+            "CEngineTraceServer::SpatialPartitionMask() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineTraceServer, vtable_addr=0x26D3B0, target=0xFB7D0, byte_offset=168, symbol=_ZNK18CEngineTraceServer20SpatialPartitionMaskEv
+                "linux64"  "21"
+            }
+            "CEngineTraceServer::SpatialPartitionTriggerMask() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CEngineTraceServer, vtable_addr=0x26D3B0, target=0xFB7E0, byte_offset=176, symbol=_ZNK18CEngineTraceServer27SpatialPartitionTriggerMaskEv
+                "linux64"  "22"
+            }
+            "CGameServer::Clear()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x95DB0, byte_offset=344, symbol=_ZN11CGameServer5ClearEv
+                "linux64"  "43"
+            }
+            "CGameServer::CreateNewClient(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x91CD0, byte_offset=432, symbol=_ZN11CGameServer15CreateNewClientEi
+                "linux64"  "54"
+            }
+            "CGameServer::FinishCertificateCheck(netadr_s&, int, char const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x92370, byte_offset=440, symbol=_ZN11CGameServer22FinishCertificateCheckER8netadr_siPKci
+                "linux64"  "55"
+            }
+            "CGameServer::Init(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x95F50, byte_offset=336, symbol=_ZN11CGameServer4InitEb
+                "linux64"  "42"
+            }
+            "CGameServer::IsPausable() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x92520, byte_offset=224, symbol=_ZNK11CGameServer10IsPausableEv
+                "linux64"  "28"
+            }
+            "CGameServer::RemoveClientFromGame(CBaseClient*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x92020, byte_offset=368, symbol=_ZN11CGameServer20RemoveClientFromGameEP11CBaseClient
+                "linux64"  "46"
+            }
+            "CGameServer::SendClientMessages(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x94C20, byte_offset=376, symbol=_ZN11CGameServer18SendClientMessagesEb
+                "linux64"  "47"
+            }
+            "CGameServer::SetMaxClients(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x962B0, byte_offset=312, symbol=_ZN11CGameServer13SetMaxClientsEi
+                "linux64"  "39"
+            }
+            "CGameServer::Shutdown()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x95F90, byte_offset=352, symbol=_ZN11CGameServer8ShutdownEv
+                "linux64"  "44"
+            }
+            "CGameServer::UpdateMasterServerPlayers()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x92160, byte_offset=528, symbol=_ZN11CGameServer25UpdateMasterServerPlayersEv
+                "linux64"  "66"
+            }
+            "CGameServer::~CGameServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x96050, byte_offset=0, symbol=_ZN11CGameServerD1Ev
+                "linux64"  "0"
+            }
+            "CGameServer::~CGameServer() [vtable: CGameServer]"
+            {
+                "library"  "engine"
+                // linux64: vtable=CGameServer, vtable_addr=0x273928, target=0x960F0, byte_offset=8, symbol=_ZN11CGameServerD0Ev
+                "linux64"  "1"
+            }
+            "CHLTVServer::BroadcastEvent(IGameEvent*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10D5A0, byte_offset=192, symbol=_ZN11CHLTVServer14BroadcastEventEP10IGameEvent
+                "linux64"  "24"
+            }
+            "CHLTVServer::CanSkipBackwards()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x113880, byte_offset=272, symbol=_ZN11CHLTVServer16CanSkipBackwardsEv
+                "linux64"  "34"
+            }
+            "CHLTVServer::Clear()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x1123A0, byte_offset=48, symbol=_ZN11CHLTVServer5ClearEv
+                "linux64"  "6"
+            }
+            "CHLTVServer::ConnectClient(netadr_s&, int, int, int, int, char const*, char const*, char const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x112EF0, byte_offset=112, symbol=_ZN11CHLTVServer13ConnectClientER8netadr_siiiiPKcS3_S3_i
+                "linux64"  "14"
+            }
+            "CHLTVServer::CreateNewClient(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C750, byte_offset=424, symbol=_ZN11CHLTVServer15CreateNewClientEi
+                "linux64"  "53"
+            }
+            "CHLTVServer::FillServerInfo(SVC_ServerInfo&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x111E80, byte_offset=72, symbol=_ZN11CHLTVServer14FillServerInfoER14SVC_ServerInfo
+                "linux64"  "9"
+            }
+            "CHLTVServer::FireGameEvent(IGameEvent*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10D700, byte_offset=16, symbol=_ZN11CHLTVServer13FireGameEventEP10IGameEvent
+                "linux64"  "2"
+            }
+            "CHLTVServer::GetBaseServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C4C0, byte_offset=120, symbol=_ZN11CHLTVServer13GetBaseServerEv
+                "linux64"  "15"
+            }
+            "CHLTVServer::GetChallengeType(netadr_s&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C560, byte_offset=88, symbol=_ZN11CHLTVServer16GetChallengeTypeER8netadr_s
+                "linux64"  "11"
+            }
+            "CHLTVServer::GetDemoFile()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C4E0, byte_offset=200, symbol=_ZN11CHLTVServer11GetDemoFileEv
+                "linux64"  "25"
+            }
+            "CHLTVServer::GetDirector()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C4D0, byte_offset=128, symbol=_ZN11CHLTVServer11GetDirectorEv
+                "linux64"  "16"
+            }
+            "CHLTVServer::GetGlobalStats(int&, int&, int&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10E1C0, byte_offset=160, symbol=_ZN11CHLTVServer14GetGlobalStatsERiS0_S0_
+                "linux64"  "20"
+            }
+            "CHLTVServer::GetHLTVSlot()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C440, byte_offset=136, symbol=_ZN11CHLTVServer11GetHLTVSlotEv
+                "linux64"  "17"
+            }
+            "CHLTVServer::GetLocalStats(int&, int&, int&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C8B0, byte_offset=152, symbol=_ZN11CHLTVServer13GetLocalStatsERiS0_S0_
+                "linux64"  "19"
+            }
+            "CHLTVServer::GetName() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10D1F0, byte_offset=96, symbol=_ZNK11CHLTVServer7GetNameEv
+                "linux64"  "12"
+            }
+            "CHLTVServer::GetNetStats(float&, float&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x112790, byte_offset=80, symbol=_ZN11CHLTVServer11GetNetStatsERfS0_
+                "linux64"  "10"
+            }
+            "CHLTVServer::GetOnlineTime()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C450, byte_offset=144, symbol=_ZN11CHLTVServer13GetOnlineTimeEv
+                "linux64"  "18"
+            }
+            "CHLTVServer::GetPassword() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10D250, byte_offset=104, symbol=_ZNK11CHLTVServer11GetPasswordEv
+                "linux64"  "13"
+            }
+            "CHLTVServer::GetPlaybackStartTick()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C530, byte_offset=208, symbol=_ZN11CHLTVServer20GetPlaybackStartTickEv
+                "linux64"  "26"
+            }
+            "CHLTVServer::GetPlaybackTick()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C540, byte_offset=216, symbol=_ZN11CHLTVServer15GetPlaybackTickEv
+                "linux64"  "27"
+            }
+            "CHLTVServer::GetPlaybackTimeScale()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C510, byte_offset=288, symbol=_ZN11CHLTVServer20GetPlaybackTimeScaleEv
+                "linux64"  "36"
+            }
+            "CHLTVServer::GetProtocolVersion()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10CE30, byte_offset=360, symbol=_ZN11CHLTVServer18GetProtocolVersionEv
+                "linux64"  "45"
+            }
+            "CHLTVServer::GetRelayAddress()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10CEA0, byte_offset=184, symbol=_ZN11CHLTVServer15GetRelayAddressEv
+                "linux64"  "23"
+            }
+            "CHLTVServer::GetTotalTicks()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C550, byte_offset=224, symbol=_ZN11CHLTVServer13GetTotalTicksEv
+                "linux64"  "28"
+            }
+            "CHLTVServer::Init(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x1125F0, byte_offset=32, symbol=_ZN11CHLTVServer4InitEb
+                "linux64"  "4"
+            }
+            "CHLTVServer::InterpolateViewpoint()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x113940, byte_offset=336, symbol=_ZN11CHLTVServer20InterpolateViewpointEv
+                "linux64"  "42"
+            }
+            "CHLTVServer::IsDemoPlayback()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C490, byte_offset=176, symbol=_ZN11CHLTVServer14IsDemoPlaybackEv
+                "linux64"  "22"
+            }
+            "CHLTVServer::IsHLTV() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x113800, byte_offset=56, symbol=_ZNK11CHLTVServer6IsHLTVEv
+                "linux64"  "7"
+            }
+            "CHLTVServer::IsLoading()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x1139E0, byte_offset=384, symbol=_ZN11CHLTVServer9IsLoadingEv
+                "linux64"  "48"
+            }
+            "CHLTVServer::IsMasterProxy()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C480, byte_offset=168, symbol=_ZN11CHLTVServer13IsMasterProxyEv
+                "linux64"  "21"
+            }
+            "CHLTVServer::IsMultiplayer() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x113820, byte_offset=64, symbol=_ZNK11CHLTVServer13IsMultiplayerEv
+                "linux64"  "8"
+            }
+            "CHLTVServer::IsPlaybackPaused()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C500, byte_offset=248, symbol=_ZN11CHLTVServer16IsPlaybackPausedEv
+                "linux64"  "31"
+            }
+            "CHLTVServer::IsPlayingBack()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C4F0, byte_offset=240, symbol=_ZN11CHLTVServer13IsPlayingBackEv
+                "linux64"  "30"
+            }
+            "CHLTVServer::IsPlayingTimeDemo()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x113840, byte_offset=256, symbol=_ZN11CHLTVServer17IsPlayingTimeDemoEv
+                "linux64"  "32"
+            }
+            "CHLTVServer::IsSkipping()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x113860, byte_offset=264, symbol=_ZN11CHLTVServer10IsSkippingEv
+                "linux64"  "33"
+            }
+            "CHLTVServer::OnLastDemoInLoopPlayed()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x1139C0, byte_offset=376, symbol=_ZN11CHLTVServer22OnLastDemoInLoopPlayedEv
+                "linux64"  "47"
+            }
+            "CHLTVServer::PausePlayback(float)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x1138A0, byte_offset=296, symbol=_ZN11CHLTVServer13PausePlaybackEf
+                "linux64"  "37"
+            }
+            "CHLTVServer::ProcessConnectionlessPacket(netpacket_s*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x1124D0, byte_offset=24, symbol=_ZN11CHLTVServer27ProcessConnectionlessPacketEP11netpacket_s
+                "linux64"  "3"
+            }
+            "CHLTVServer::ReadPacket()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x113960, byte_offset=344, symbol=_ZN11CHLTVServer10ReadPacketEv
+                "linux64"  "43"
+            }
+            "CHLTVServer::ResetDemoInterpolation()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x113980, byte_offset=352, symbol=_ZN11CHLTVServer22ResetDemoInterpolationEv
+                "linux64"  "44"
+            }
+            "CHLTVServer::ResumePlayback()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x113900, byte_offset=320, symbol=_ZN11CHLTVServer14ResumePlaybackEv
+                "linux64"  "40"
+            }
+            "CHLTVServer::SendClientMessages(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10CD20, byte_offset=408, symbol=_ZN11CHLTVServer18SendClientMessagesEb
+                "linux64"  "51"
+            }
+            "CHLTVServer::SetEndTick(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x1138E0, byte_offset=312, symbol=_ZN11CHLTVServer10SetEndTickEi
+                "linux64"  "39"
+            }
+            "CHLTVServer::SetMaxClients(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C420, byte_offset=392, symbol=_ZN11CHLTVServer13SetMaxClientsEi
+                "linux64"  "49"
+            }
+            "CHLTVServer::SetPlaybackTimeScale(float)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C520, byte_offset=280, symbol=_ZN11CHLTVServer20SetPlaybackTimeScaleEf
+                "linux64"  "35"
+            }
+            "CHLTVServer::ShouldLoopDemos()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x1139A0, byte_offset=368, symbol=_ZN11CHLTVServer15ShouldLoopDemosEv
+                "linux64"  "46"
+            }
+            "CHLTVServer::ShouldUpdateMasterServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C4A0, byte_offset=416, symbol=_ZN11CHLTVServer24ShouldUpdateMasterServerEv
+                "linux64"  "52"
+            }
+            "CHLTVServer::Shutdown()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x112840, byte_offset=40, symbol=_ZN11CHLTVServer8ShutdownEv
+                "linux64"  "5"
+            }
+            "CHLTVServer::SkipToTick(int, bool, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x1138C0, byte_offset=304, symbol=_ZN11CHLTVServer10SkipToTickEibb
+                "linux64"  "38"
+            }
+            "CHLTVServer::StartPlayback(char const*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x112D80, byte_offset=232, symbol=_ZN11CHLTVServer13StartPlaybackEPKcb
+                "linux64"  "29"
+            }
+            "CHLTVServer::StopPlayback()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x113920, byte_offset=328, symbol=_ZN11CHLTVServer12StopPlaybackEv
+                "linux64"  "41"
+            }
+            "CHLTVServer::UserInfoChanged(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x10C4B0, byte_offset=400, symbol=_ZN11CHLTVServer15UserInfoChangedEi
+                "linux64"  "50"
+            }
+            "CHLTVServer::~CHLTVServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x110D70, byte_offset=0, symbol=_ZN11CHLTVServerD1Ev
+                "linux64"  "0"
+            }
+            "CHLTVServer::~CHLTVServer() [vtable: CHLTVServer]"
+            {
+                "library"  "engine"
+                // linux64: vtable=CHLTVServer, vtable_addr=0x2750D8, target=0x110F20, byte_offset=8, symbol=_ZN11CHLTVServerD0Ev
+                "linux64"  "1"
+            }
+            "CModelInfoServer::FindOrLoadModel(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CModelInfoServer, vtable_addr=0x26DC20, target=0x127DA0, byte_offset=320, symbol=_ZN16CModelInfoServer15FindOrLoadModelEPKc
+                "linux64"  "40"
+            }
+            "CModelInfoServer::GetDynamicModelStringTable() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CModelInfoServer, vtable_addr=0x26DC20, target=0x127D80, byte_offset=480, symbol=_ZNK16CModelInfoServer26GetDynamicModelStringTableEv
+                "linux64"  "60"
+            }
+            "CModelInfoServer::GetModel(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CModelInfoServer, vtable_addr=0x26DC20, target=0x128D50, byte_offset=16, symbol=_ZN16CModelInfoServer8GetModelEi
+                "linux64"  "2"
+            }
+            "CModelInfoServer::GetModelMaterialColorAndLighting(model_t const*, Vector const&, QAngle const&, CGameTrace*, Vector&, Vector&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CModelInfoServer, vtable_addr=0x26DC20, target=0x127E60, byte_offset=208, symbol=_ZN16CModelInfoServer32GetModelMaterialColorAndLightingEPK7model_tRK6VectorRK6QAngleP10CGameTraceRS3_SB_
+                "linux64"  "26"
+            }
+            "CModelInfoServer::LookupPrecachedModelIndex(char const*) const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CModelInfoServer, vtable_addr=0x26DC20, target=0x127E50, byte_offset=488, symbol=_ZNK16CModelInfoServer25LookupPrecachedModelIndexEPKc
+                "linux64"  "61"
+            }
+            "CModelInfoServer::OnDynamicModelsStringTableChange(int, char const*, void const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CModelInfoServer, vtable_addr=0x26DC20, target=0x127D90, byte_offset=472, symbol=_ZN16CModelInfoServer32OnDynamicModelsStringTableChangeEiPKcPKv
+                "linux64"  "59"
+            }
+            "CModelInfoServer::RegisterDynamicModel(char const*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CModelInfoServer, vtable_addr=0x26DC20, target=0x128FB0, byte_offset=424, symbol=_ZN16CModelInfoServer20RegisterDynamicModelEPKcb
+                "linux64"  "53"
+            }
+            "CModelInfoServer::~CModelInfoServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CModelInfoServer, vtable_addr=0x26DC20, target=0x129440, byte_offset=0, symbol=_ZN16CModelInfoServerD1Ev
+                "linux64"  "0"
+            }
+            "CModelInfoServer::~CModelInfoServer() [vtable: CModelInfoServer]"
+            {
+                "library"  "engine"
+                // linux64: vtable=CModelInfoServer, vtable_addr=0x26DC20, target=0x129450, byte_offset=8, symbol=_ZN16CModelInfoServerD0Ev
+                "linux64"  "1"
+            }
+            "CPureServerWhitelist::AddRef()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CPureServerWhitelist, vtable_addr=0x26FC40, target=0x156500, byte_offset=0, symbol=_ZN20CPureServerWhitelist6AddRefEv
+                "linux64"  "0"
+            }
+            "CPureServerWhitelist::GetFileClass(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CPureServerWhitelist, vtable_addr=0x26FC40, target=0x1583D0, byte_offset=16, symbol=_ZN20CPureServerWhitelist12GetFileClassEPKc
+                "linux64"  "2"
+            }
+            "CPureServerWhitelist::GetTrustedKey(int, int*) const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CPureServerWhitelist, vtable_addr=0x26FC40, target=0x156510, byte_offset=32, symbol=_ZNK20CPureServerWhitelist13GetTrustedKeyEiPi
+                "linux64"  "4"
+            }
+            "CPureServerWhitelist::GetTrustedKeyCount() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CPureServerWhitelist, vtable_addr=0x26FC40, target=0x1564F0, byte_offset=24, symbol=_ZNK20CPureServerWhitelist18GetTrustedKeyCountEv
+                "linux64"  "3"
+            }
+            "CPureServerWhitelist::Release()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CPureServerWhitelist, vtable_addr=0x26FC40, target=0x158710, byte_offset=8, symbol=_ZN20CPureServerWhitelist7ReleaseEv
+                "linux64"  "1"
+            }
+            "CRConServer::OnSocketAccepted(int, netadr_s const&, void**)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CRConServer, vtable_addr=0x26C1A0, target=0x87E50, byte_offset=8, symbol=_ZN11CRConServer16OnSocketAcceptedEiRK8netadr_sPPv
+                "linux64"  "1"
+            }
+            "CRConServer::OnSocketClosed(int, netadr_s const&, void*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CRConServer, vtable_addr=0x26C1A0, target=0x872F0, byte_offset=16, symbol=_ZN11CRConServer14OnSocketClosedEiRK8netadr_sPv
+                "linux64"  "2"
+            }
+            "CRConServer::ShouldAcceptSocket(int, netadr_s const&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CRConServer, vtable_addr=0x26C1A0, target=0x87250, byte_offset=0, symbol=_ZN11CRConServer18ShouldAcceptSocketEiRK8netadr_s
+                "linux64"  "0"
+            }
+            "CReplayServer::BroadcastEvent(IGameEvent*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x163830, byte_offset=176, symbol=_ZN13CReplayServer14BroadcastEventEP10IGameEvent
+                "linux64"  "22"
+            }
+            "CReplayServer::Clear()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x162FE0, byte_offset=48, symbol=_ZN13CReplayServer5ClearEv
+                "linux64"  "6"
+            }
+            "CReplayServer::ConnectClient(netadr_s&, int, int, int, int, char const*, char const*, char const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x160970, byte_offset=104, symbol=_ZN13CReplayServer13ConnectClientER8netadr_siiiiPKcS3_S3_i
+                "linux64"  "13"
+            }
+            "CReplayServer::CreateFakeClient(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x1609B0, byte_offset=136, symbol=_ZN13CReplayServer16CreateFakeClientEPKc
+                "linux64"  "17"
+            }
+            "CReplayServer::FillServerInfo(SVC_ServerInfo&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x162F70, byte_offset=64, symbol=_ZN13CReplayServer14FillServerInfoER14SVC_ServerInfo
+                "linux64"  "8"
+            }
+            "CReplayServer::FireGameEvent(IGameEvent*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x160E90, byte_offset=16, symbol=_ZN13CReplayServer13FireGameEventEP10IGameEvent
+                "linux64"  "2"
+            }
+            "CReplayServer::GetBaseServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x160940, byte_offset=144, symbol=_ZN13CReplayServer13GetBaseServerEv
+                "linux64"  "18"
+            }
+            "CReplayServer::GetChallengeType(netadr_s&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x160950, byte_offset=80, symbol=_ZN13CReplayServer16GetChallengeTypeER8netadr_s
+                "linux64"  "10"
+            }
+            "CReplayServer::GetDirector()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x163810, byte_offset=152, symbol=_ZN13CReplayServer11GetDirectorEv
+                "linux64"  "19"
+            }
+            "CReplayServer::GetName() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x160BA0, byte_offset=88, symbol=_ZNK13CReplayServer7GetNameEv
+                "linux64"  "11"
+            }
+            "CReplayServer::GetNetStats(float&, float&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x163160, byte_offset=72, symbol=_ZN13CReplayServer11GetNetStatsERfS0_
+                "linux64"  "9"
+            }
+            "CReplayServer::GetOnlineTime()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x1608F0, byte_offset=168, symbol=_ZN13CReplayServer13GetOnlineTimeEv
+                "linux64"  "21"
+            }
+            "CReplayServer::GetPassword() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x160960, byte_offset=96, symbol=_ZNK13CReplayServer11GetPasswordEv
+                "linux64"  "12"
+            }
+            "CReplayServer::GetReplaySlot()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x1608E0, byte_offset=160, symbol=_ZN13CReplayServer13GetReplaySlotEv
+                "linux64"  "20"
+            }
+            "CReplayServer::Init(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x163100, byte_offset=40, symbol=_ZN13CReplayServer4InitEb
+                "linux64"  "5"
+            }
+            "CReplayServer::IsMultiplayer() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x1637D0, byte_offset=24, symbol=_ZNK13CReplayServer13IsMultiplayerEv
+                "linux64"  "3"
+            }
+            "CReplayServer::IsRecording()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x11E8F0, byte_offset=184, symbol=_ZN13CReplayServer11IsRecordingEv
+                "linux64"  "23"
+            }
+            "CReplayServer::IsReplay() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x1637F0, byte_offset=32, symbol=_ZNK13CReplayServer8IsReplayEv
+                "linux64"  "4"
+            }
+            "CReplayServer::RejectConnection(netadr_s const&, int, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x1609A0, byte_offset=128, symbol=_ZN13CReplayServer16RejectConnectionERK8netadr_siPKc
+                "linux64"  "16"
+            }
+            "CReplayServer::ReplyChallenge(netadr_s&, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x160980, byte_offset=112, symbol=_ZN13CReplayServer14ReplyChallengeER8netadr_si
+                "linux64"  "14"
+            }
+            "CReplayServer::ReplyServerChallenge(netadr_s&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x160990, byte_offset=120, symbol=_ZN13CReplayServer20ReplyServerChallengeER8netadr_s
+                "linux64"  "15"
+            }
+            "CReplayServer::SetMaxClients(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x1608C0, byte_offset=208, symbol=_ZN13CReplayServer13SetMaxClientsEi
+                "linux64"  "26"
+            }
+            "CReplayServer::ShouldUpdateMasterServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x160920, byte_offset=224, symbol=_ZN13CReplayServer24ShouldUpdateMasterServerEv
+                "linux64"  "28"
+            }
+            "CReplayServer::Shutdown()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x163200, byte_offset=56, symbol=_ZN13CReplayServer8ShutdownEv
+                "linux64"  "7"
+            }
+            "CReplayServer::StartRecording()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x162EE0, byte_offset=192, symbol=_ZN13CReplayServer14StartRecordingEv
+                "linux64"  "24"
+            }
+            "CReplayServer::StopRecording()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x163180, byte_offset=200, symbol=_ZN13CReplayServer13StopRecordingEv
+                "linux64"  "25"
+            }
+            "CReplayServer::UserInfoChanged(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x160930, byte_offset=216, symbol=_ZN13CReplayServer15UserInfoChangedEi
+                "linux64"  "27"
+            }
+            "CReplayServer::~CReplayServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x162970, byte_offset=0, symbol=_ZN13CReplayServerD1Ev
+                "linux64"  "0"
+            }
+            "CReplayServer::~CReplayServer() [vtable: CReplayServer]"
+            {
+                "library"  "engine"
+                // linux64: vtable=CReplayServer, vtable_addr=0x276118, target=0x162AE0, byte_offset=8, symbol=_ZN13CReplayServerD0Ev
+                "linux64"  "1"
+            }
+            "CServerDatatableStack::RecurseAndCallProxies(CSendNode*, unsigned char*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerDatatableStack, vtable_addr=0x26D258, target=0xF0660, byte_offset=0, symbol=_ZN21CServerDatatableStack21RecurseAndCallProxiesEP9CSendNodePh
+                "linux64"  "0"
+            }
+            "CServerEngineTools::FrameUpdatePostEntityThinkAllTools()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19AE60, byte_offset=56, symbol=_ZN18CServerEngineTools34FrameUpdatePostEntityThinkAllToolsEv
+                "linux64"  "7"
+            }
+            "CServerEngineTools::FrameUpdatePreEntityThinkAllTools()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19AF90, byte_offset=48, symbol=_ZN18CServerEngineTools33FrameUpdatePreEntityThinkAllToolsEv
+                "linux64"  "6"
+            }
+            "CServerEngineTools::GetEntityData(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19A8B0, byte_offset=72, symbol=_ZN18CServerEngineTools13GetEntityDataEPKc
+                "linux64"  "9"
+            }
+            "CServerEngineTools::InToolMode()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19A560, byte_offset=88, symbol=_ZN18CServerEngineTools10InToolModeEv
+                "linux64"  "11"
+            }
+            "CServerEngineTools::LevelInitPostEntityAllTools()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19AFD0, byte_offset=24, symbol=_ZN18CServerEngineTools27LevelInitPostEntityAllToolsEv
+                "linux64"  "3"
+            }
+            "CServerEngineTools::LevelInitPreEntityAllTools()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19ABF0, byte_offset=16, symbol=_ZN18CServerEngineTools26LevelInitPreEntityAllToolsEv
+                "linux64"  "2"
+            }
+            "CServerEngineTools::LevelShutdownPostEntityAllTools()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19B010, byte_offset=40, symbol=_ZN18CServerEngineTools31LevelShutdownPostEntityAllToolsEv
+                "linux64"  "5"
+            }
+            "CServerEngineTools::LevelShutdownPreEntityAllTools()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19B140, byte_offset=32, symbol=_ZN18CServerEngineTools30LevelShutdownPreEntityAllToolsEv
+                "linux64"  "4"
+            }
+            "CServerEngineTools::PreClientUpdateAllTools()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19AE10, byte_offset=64, symbol=_ZN18CServerEngineTools23PreClientUpdateAllToolsEv
+                "linux64"  "8"
+            }
+            "CServerEngineTools::PreSetupVisibilityAllTools()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19B180, byte_offset=80, symbol=_ZN18CServerEngineTools26PreSetupVisibilityAllToolsEv
+                "linux64"  "10"
+            }
+            "CServerEngineTools::~CServerEngineTools()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19BD00, byte_offset=0, symbol=_ZN18CServerEngineToolsD1Ev
+                "linux64"  "0"
+            }
+            "CServerEngineTools::~CServerEngineTools() [vtable: CServerEngineTools]"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerEngineTools, vtable_addr=0x270EF0, target=0x19BD30, byte_offset=8, symbol=_ZN18CServerEngineToolsD0Ev
+                "linux64"  "1"
+            }
+            "CServerPlugin::ClientActive(edict_t*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA8010, byte_offset=56, symbol=_ZN13CServerPlugin12ClientActiveEP7edict_tb
+                "linux64"  "7"
+            }
+            "CServerPlugin::ClientCommand(edict_t*, CCommand const&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA8470, byte_offset=104, symbol=_ZN13CServerPlugin13ClientCommandEP7edict_tRK8CCommand
+                "linux64"  "13"
+            }
+            "CServerPlugin::ClientCommand(edict_t*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA88B0, byte_offset=8, symbol=_ZN13CServerPlugin13ClientCommandEP7edict_tPKc
+                "linux64"  "1"
+            }
+            "CServerPlugin::ClientConnect(edict_t*, char const*, char const*, char*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA8300, byte_offset=96, symbol=_ZN13CServerPlugin13ClientConnectEP7edict_tPKcS3_Pci
+                "linux64"  "12"
+            }
+            "CServerPlugin::ClientDisconnect(edict_t*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA80B0, byte_offset=64, symbol=_ZN13CServerPlugin16ClientDisconnectEP7edict_t
+                "linux64"  "8"
+            }
+            "CServerPlugin::ClientPutInServer(edict_t*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA8140, byte_offset=72, symbol=_ZN13CServerPlugin17ClientPutInServerEP7edict_tPKc
+                "linux64"  "9"
+            }
+            "CServerPlugin::ClientSettingsChanged(edict_t*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA8270, byte_offset=88, symbol=_ZN13CServerPlugin21ClientSettingsChangedEP7edict_t
+                "linux64"  "11"
+            }
+            "CServerPlugin::CreateMessage(edict_t*, DIALOG_TYPE, KeyValues*, IServerPluginCallbacks*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA99A0, byte_offset=0, symbol=_ZN13CServerPlugin13CreateMessageEP7edict_t11DIALOG_TYPEP9KeyValuesP22IServerPluginCallbacks
+                "linux64"  "0"
+            }
+            "CServerPlugin::GameFrame(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA7F00, byte_offset=40, symbol=_ZN13CServerPlugin9GameFrameEb
+                "linux64"  "5"
+            }
+            "CServerPlugin::LevelInit(char const*, char const*, char const*, char const*, bool, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA87C0, byte_offset=24, symbol=_ZN13CServerPlugin9LevelInitEPKcS1_S1_S1_bb
+                "linux64"  "3"
+            }
+            "CServerPlugin::LevelShutdown()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA7F90, byte_offset=48, symbol=_ZN13CServerPlugin13LevelShutdownEv
+                "linux64"  "6"
+            }
+            "CServerPlugin::NetworkIDValidated(char const*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA8530, byte_offset=112, symbol=_ZN13CServerPlugin18NetworkIDValidatedEPKcS1_
+                "linux64"  "14"
+            }
+            "CServerPlugin::OnEdictAllocated(edict_t*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA8680, byte_offset=128, symbol=_ZN13CServerPlugin16OnEdictAllocatedEP7edict_t
+                "linux64"  "16"
+            }
+            "CServerPlugin::OnEdictFreed(edict_t const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA8720, byte_offset=136, symbol=_ZN13CServerPlugin12OnEdictFreedEPK7edict_t
+                "linux64"  "17"
+            }
+            "CServerPlugin::OnQueryCvarValueFinished(int, edict_t*, EQueryCvarValueStatus, char const*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA85D0, byte_offset=120, symbol=_ZN13CServerPlugin24OnQueryCvarValueFinishedEiP7edict_t21EQueryCvarValueStatusPKcS4_
+                "linux64"  "15"
+            }
+            "CServerPlugin::ServerActivate(edict_t*, int, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA7E50, byte_offset=32, symbol=_ZN13CServerPlugin14ServerActivateEP7edict_tii
+                "linux64"  "4"
+            }
+            "CServerPlugin::SetCommandClient(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA81E0, byte_offset=80, symbol=_ZN13CServerPlugin16SetCommandClientEi
+                "linux64"  "10"
+            }
+            "CServerPlugin::StartQueryCvarValue(edict_t*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerPlugin, vtable_addr=0x26CDB0, target=0xA8C30, byte_offset=16, symbol=_ZN13CServerPlugin19StartQueryCvarValueEP7edict_tPKc
+                "linux64"  "2"
+            }
+            "CServerRemoteAccess::GetNextListenerID(bool, netadr_s const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerRemoteAccess, vtable_addr=0x26CE50, target=0xAB860, byte_offset=32, symbol=_ZN19CServerRemoteAccess17GetNextListenerIDEbPK8netadr_s
+                "linux64"  "4"
+            }
+            "CServerRemoteAccess::ReadDataResponse(unsigned int, void*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerRemoteAccess, vtable_addr=0x26CE50, target=0xAB770, byte_offset=24, symbol=_ZN19CServerRemoteAccess16ReadDataResponseEjPvi
+                "linux64"  "3"
+            }
+            "CServerRemoteAccess::RegisterAdminUIID(unsigned int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerRemoteAccess, vtable_addr=0x26CE50, target=0xADAF0, byte_offset=40, symbol=_ZN19CServerRemoteAccess17RegisterAdminUIIDEj
+                "linux64"  "5"
+            }
+            "CServerRemoteAccess::WriteDataRequest(unsigned int, void const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerRemoteAccess, vtable_addr=0x26CE50, target=0xADAB0, byte_offset=16, symbol=_ZN19CServerRemoteAccess16WriteDataRequestEjPKvi
+                "linux64"  "2"
+            }
+            "CServerRemoteAccess::~CServerRemoteAccess()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerRemoteAccess, vtable_addr=0x26CE50, target=0xADCA0, byte_offset=0, symbol=_ZN19CServerRemoteAccessD1Ev
+                "linux64"  "0"
+            }
+            "CServerRemoteAccess::~CServerRemoteAccess() [vtable: CServerRemoteAccess]"
+            {
+                "library"  "engine"
+                // linux64: vtable=CServerRemoteAccess, vtable_addr=0x26CE50, target=0xADD30, byte_offset=8, symbol=_ZN19CServerRemoteAccessD0Ev
+                "linux64"  "1"
+            }
+            "CVEngineServer22::IsMapValid(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer22, vtable_addr=0x26C398, target=0x8EBF0, byte_offset=8, symbol=_ZN16CVEngineServer2210IsMapValidEPKc
+                "linux64"  "1"
+            }
+            "CVEngineServer::AddOriginToPVS(Vector const&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E4C0, byte_offset=472, symbol=_ZN14CVEngineServer14AddOriginToPVSERK6Vector
+                "linux64"  "59"
+            }
+            "CVEngineServer::AllowImmediateEdictReuse()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E3B0, byte_offset=728, symbol=_ZN14CVEngineServer24AllowImmediateEdictReuseEv
+                "linux64"  "91"
+            }
+            "CVEngineServer::BuildEntityClusterList(edict_t*, PVSInfo_t*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CF60, byte_offset=584, symbol=_ZN14CVEngineServer22BuildEntityClusterListEP7edict_tP9PVSInfo_t
+                "linux64"  "73"
+            }
+            "CVEngineServer::CanPlayerChangeName(edict_t const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DDA0, byte_offset=968, symbol=_ZN14CVEngineServer19CanPlayerChangeNameEPK7edict_t
+                "linux64"  "121"
+            }
+            "CVEngineServer::ChangeLevel(char const*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EAC0, byte_offset=0, symbol=_ZN14CVEngineServer11ChangeLevelEPKcS1_
+                "linux64"  "0"
+            }
+            "CVEngineServer::ChangeTeam(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DAA0, byte_offset=776, symbol=_ZN14CVEngineServer10ChangeTeamEPKc
+                "linux64"  "97"
+            }
+            "CVEngineServer::CheckAreasConnected(int, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CD50, byte_offset=504, symbol=_ZN14CVEngineServer19CheckAreasConnectedEii
+                "linux64"  "63"
+            }
+            "CVEngineServer::CheckBoxInPVS(Vector const&, Vector const&, unsigned char const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E970, byte_offset=112, symbol=_ZN14CVEngineServer13CheckBoxInPVSERK6VectorS2_PKhi
+                "linux64"  "14"
+            }
+            "CVEngineServer::CheckHeadnodeVisible(int, unsigned char const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E490, byte_offset=496, symbol=_ZN14CVEngineServer20CheckHeadnodeVisibleEiPKhi
+                "linux64"  "62"
+            }
+            "CVEngineServer::CheckOriginInPVS(Vector const&, unsigned char const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E240, byte_offset=104, symbol=_ZN14CVEngineServer16CheckOriginInPVSERK6VectorPKhi
+                "linux64"  "13"
+            }
+            "CVEngineServer::CleanUpEntityClusterList(PVSInfo_t*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CE10, byte_offset=784, symbol=_ZN14CVEngineServer24CleanUpEntityClusterListEP9PVSInfo_t
+                "linux64"  "98"
+            }
+            "CVEngineServer::ClearSaveDir()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CD30, byte_offset=552, symbol=_ZN14CVEngineServer12ClearSaveDirEv
+                "linux64"  "69"
+            }
+            "CVEngineServer::ClearSaveDir() [vtable: CVEngineServer]"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CD30, byte_offset=664, symbol=_ZN14CVEngineServer12ClearSaveDirEv
+                "linux64"  "83"
+            }
+            "CVEngineServer::ClientCommand(edict_t*, char const*, ...)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x906A0, byte_offset=304, symbol=_ZN14CVEngineServer13ClientCommandEP7edict_tPKcz
+                "linux64"  "38"
+            }
+            "CVEngineServer::ClientCommandKeyValues(edict_t*, KeyValues*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E0E0, byte_offset=896, symbol=_ZN14CVEngineServer22ClientCommandKeyValuesEP7edict_tP9KeyValues
+                "linux64"  "112"
+            }
+            "CVEngineServer::ClientPrintf(edict_t*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E070, byte_offset=360, symbol=_ZN14CVEngineServer12ClientPrintfEP7edict_tPKc
+                "linux64"  "45"
+            }
+            "CVEngineServer::CompareFileTime(char const*, char const*, int*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E520, byte_offset=416, symbol=_ZN14CVEngineServer15CompareFileTimeEPKcS1_Pi
+                "linux64"  "52"
+            }
+            "CVEngineServer::Con_NPrintf(int, char const*, ...)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DA30, byte_offset=368, symbol=_ZN14CVEngineServer11Con_NPrintfEiPKcz
+                "linux64"  "46"
+            }
+            "CVEngineServer::Con_NXPrintf(con_nprint_s const*, char const*, ...)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DA40, byte_offset=376, symbol=_ZN14CVEngineServer12Con_NXPrintfEPK12con_nprint_sPKcz
+                "linux64"  "47"
+            }
+            "CVEngineServer::CopyFile(char const*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E4E0, byte_offset=456, symbol=_ZN14CVEngineServer8CopyFileEPKcS1_
+                "linux64"  "57"
+            }
+            "CVEngineServer::CreateEdict(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E930, byte_offset=168, symbol=_ZN14CVEngineServer11CreateEdictEi
+                "linux64"  "21"
+            }
+            "CVEngineServer::CreateFakeClient(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x91950, byte_offset=432, symbol=_ZN14CVEngineServer16CreateFakeClientEPKc
+                "linux64"  "54"
+            }
+            "CVEngineServer::CreateFakeClientEx(char const*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x91970, byte_offset=928, symbol=_ZN14CVEngineServer18CreateFakeClientExEPKcb
+                "linux64"  "116"
+            }
+            "CVEngineServer::CreateSpatialPartition(Vector const&, Vector const&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E480, byte_offset=608, symbol=_ZN14CVEngineServer22CreateSpatialPartitionERK6VectorS2_
+                "linux64"  "76"
+            }
+            "CVEngineServer::CrosshairAngle(edict_t const*, float, float)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x90AB0, byte_offset=400, symbol=_ZN14CVEngineServer14CrosshairAngleEPK7edict_tff
+                "linux64"  "50"
+            }
+            "CVEngineServer::DestroySpatialPartition(ISpatialPartition*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E470, byte_offset=616, symbol=_ZN14CVEngineServer23DestroySpatialPartitionEP17ISpatialPartition
+                "linux64"  "77"
+            }
+            "CVEngineServer::DrawMapToScratchPad(IScratchPad3D*, unsigned long)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x91160, byte_offset=624, symbol=_ZN14CVEngineServer19DrawMapToScratchPadEP13IScratchPad3Dm
+                "linux64"  "78"
+            }
+            "CVEngineServer::EmitAmbientSound(int, Vector const&, char const*, float, soundlevel_t, int, int, float)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x91430, byte_offset=216, symbol=_ZN14CVEngineServer16EmitAmbientSoundEiRK6VectorPKcf12soundlevel_tiif
+                "linux64"  "27"
+            }
+            "CVEngineServer::EntityMessageBegin(int, ServerClass*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E5F0, byte_offset=336, symbol=_ZN14CVEngineServer18EntityMessageBeginEiP11ServerClassb
+                "linux64"  "42"
+            }
+            "CVEngineServer::FadeClientVolume(edict_t const*, float, float, float, float)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x90870, byte_offset=224, symbol=_ZN14CVEngineServer16FadeClientVolumeEPK7edict_tffff
+                "linux64"  "28"
+            }
+            "CVEngineServer::FindMap(char*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DB90, byte_offset=976, symbol=_ZN14CVEngineServer7FindMapEPci
+                "linux64"  "122"
+            }
+            "CVEngineServer::ForceExactFile(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E460, byte_offset=648, symbol=_ZN14CVEngineServer14ForceExactFileEPKc
+                "linux64"  "81"
+            }
+            "CVEngineServer::ForceModelBounds(char const*, Vector const&, Vector const&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EFF0, byte_offset=656, symbol=_ZN14CVEngineServer16ForceModelBoundsEPKcRK6VectorS4_
+                "linux64"  "82"
+            }
+            "CVEngineServer::ForceSimpleMaterial(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EFB0, byte_offset=680, symbol=_ZN14CVEngineServer19ForceSimpleMaterialEPKc
+                "linux64"  "85"
+            }
+            "CVEngineServer::FreeEntPrivateData(void*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8D9F0, byte_offset=192, symbol=_ZN14CVEngineServer18FreeEntPrivateDataEPv
+                "linux64"  "24"
+            }
+            "CVEngineServer::GetAchievementMgr()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DAC0, byte_offset=800, symbol=_ZN14CVEngineServer17GetAchievementMgrEv
+                "linux64"  "100"
+            }
+            "CVEngineServer::GetAllClusterBounds(bbox_t*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DE50, byte_offset=920, symbol=_ZN14CVEngineServer19GetAllClusterBoundsEP6bbox_ti
+                "linux64"  "115"
+            }
+            "CVEngineServer::GetAppID()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E3A0, byte_offset=808, symbol=_ZN14CVEngineServer8GetAppIDEv
+                "linux64"  "101"
+            }
+            "CVEngineServer::GetArea(Vector const&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CD70, byte_offset=512, symbol=_ZN14CVEngineServer7GetAreaERK6Vector
+                "linux64"  "64"
+            }
+            "CVEngineServer::GetAreaBits(int, unsigned char*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CD90, byte_offset=520, symbol=_ZN14CVEngineServer11GetAreaBitsEiPhi
+                "linux64"  "65"
+            }
+            "CVEngineServer::GetAreaPortalPlane(Vector const&, int, VPlane*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CDA0, byte_offset=528, symbol=_ZN14CVEngineServer18GetAreaPortalPlaneERK6VectoriP6VPlane
+                "linux64"  "66"
+            }
+            "CVEngineServer::GetChangeAccessor(edict_t const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DFF0, byte_offset=744, symbol=_ZN14CVEngineServer17GetChangeAccessorEPK7edict_t
+                "linux64"  "93"
+            }
+            "CVEngineServer::GetClientConVarValue(int, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EE30, byte_offset=440, symbol=_ZN14CVEngineServer20GetClientConVarValueEiPKc
+                "linux64"  "55"
+            }
+            "CVEngineServer::GetClientSteamID(edict_t*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8F190, byte_offset=880, symbol=_ZN14CVEngineServer16GetClientSteamIDEP7edict_t
+                "linux64"  "110"
+            }
+            "CVEngineServer::GetClientSteamIDByPlayerIndex(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8F2F0, byte_offset=904, symbol=_ZN14CVEngineServer29GetClientSteamIDByPlayerIndexEi
+                "linux64"  "113"
+            }
+            "CVEngineServer::GetClusterCount()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DB00, byte_offset=912, symbol=_ZN14CVEngineServer15GetClusterCountEv
+                "linux64"  "114"
+            }
+            "CVEngineServer::GetClusterForOrigin(Vector const&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DB60, byte_offset=88, symbol=_ZN14CVEngineServer19GetClusterForOriginERK6Vector
+                "linux64"  "11"
+            }
+            "CVEngineServer::GetEntityCount()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8D990, byte_offset=136, symbol=_ZN14CVEngineServer14GetEntityCountEv
+                "linux64"  "17"
+            }
+            "CVEngineServer::GetEntityTransmitBitsForClient(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8ED10, byte_offset=632, symbol=_ZN14CVEngineServer30GetEntityTransmitBitsForClientEi
+                "linux64"  "79"
+            }
+            "CVEngineServer::GetGameDir(char*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E530, byte_offset=408, symbol=_ZN14CVEngineServer10GetGameDirEPci
+                "linux64"  "51"
+            }
+            "CVEngineServer::GetGameServerSteamID()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8F0E0, byte_offset=888, symbol=_ZN14CVEngineServer20GetGameServerSteamIDEv
+                "linux64"  "111"
+            }
+            "CVEngineServer::GetGamestatsData()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DAE0, byte_offset=872, symbol=_ZN14CVEngineServer16GetGamestatsDataEv
+                "linux64"  "109"
+            }
+            "CVEngineServer::GetIServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DB30, byte_offset=952, symbol=_ZN14CVEngineServer10GetIServerEv
+                "linux64"  "119"
+            }
+            "CVEngineServer::GetMapEntitiesString()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CDD0, byte_offset=560, symbol=_ZN14CVEngineServer20GetMapEntitiesStringEv
+                "linux64"  "70"
+            }
+            "CVEngineServer::GetMostRecentlyLoadedFileName()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DA70, byte_offset=752, symbol=_ZN14CVEngineServer29GetMostRecentlyLoadedFileNameEv
+                "linux64"  "94"
+            }
+            "CVEngineServer::GetPVSForCluster(int, int, unsigned char*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E990, byte_offset=96, symbol=_ZN14CVEngineServer16GetPVSForClusterEiiPh
+                "linux64"  "12"
+            }
+            "CVEngineServer::GetPlayerInfo(int, player_info_s*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x91940, byte_offset=840, symbol=_ZN14CVEngineServer13GetPlayerInfoEiP13player_info_s
+                "linux64"  "105"
+            }
+            "CVEngineServer::GetPlayerNetInfo(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8D9B0, byte_offset=160, symbol=_ZN14CVEngineServer16GetPlayerNetInfoEi
+                "linux64"  "20"
+            }
+            "CVEngineServer::GetPlayerNetworkIDString(edict_t const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8ED70, byte_offset=128, symbol=_ZN14CVEngineServer24GetPlayerNetworkIDStringEPK7edict_t
+                "linux64"  "16"
+            }
+            "CVEngineServer::GetPlayerUserId(edict_t const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EDD0, byte_offset=120, symbol=_ZN14CVEngineServer15GetPlayerUserIdEPK7edict_t
+                "linux64"  "15"
+            }
+            "CVEngineServer::GetPrevCheckTransmitInfo(edict_t*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E3C0, byte_offset=712, symbol=_ZN14CVEngineServer24GetPrevCheckTransmitInfoEP7edict_t
+                "linux64"  "89"
+            }
+            "CVEngineServer::GetReplay()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DAF0, byte_offset=992, symbol=_ZN14CVEngineServer9GetReplayEv
+                "linux64"  "124"
+            }
+            "CVEngineServer::GetSaveFileName()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DA80, byte_offset=760, symbol=_ZN14CVEngineServer15GetSaveFileNameEv
+                "linux64"  "95"
+            }
+            "CVEngineServer::GetServerTime() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x91420, byte_offset=944, symbol=_ZNK14CVEngineServer13GetServerTimeEv
+                "linux64"  "118"
+            }
+            "CVEngineServer::GetServerVersion() const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DE40, byte_offset=936, symbol=_ZNK14CVEngineServer16GetServerVersionEv
+                "linux64"  "117"
+            }
+            "CVEngineServer::GetSharedEdictChangeInfo()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DA60, byte_offset=720, symbol=_ZN14CVEngineServer24GetSharedEdictChangeInfoEv
+                "linux64"  "90"
+            }
+            "CVEngineServer::IndexOfEdict(edict_t const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E1E0, byte_offset=144, symbol=_ZN14CVEngineServer12IndexOfEdictEPK7edict_t
+                "linux64"  "18"
+            }
+            "CVEngineServer::InsertServerCommand(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E2C0, byte_offset=832, symbol=_ZN14CVEngineServer19InsertServerCommandEPKc
+                "linux64"  "104"
+            }
+            "CVEngineServer::IsClientFullyAuthenticated(edict_t*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E020, byte_offset=848, symbol=_ZN14CVEngineServer26IsClientFullyAuthenticatedEP7edict_t
+                "linux64"  "106"
+            }
+            "CVEngineServer::IsDecalPrecached(char const*) const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EA20, byte_offset=72, symbol=_ZNK14CVEngineServer16IsDecalPrecachedEPKc
+                "linux64"  "9"
+            }
+            "CVEngineServer::IsDedicatedServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8D950, byte_offset=16, symbol=_ZN14CVEngineServer17IsDedicatedServerEv
+                "linux64"  "2"
+            }
+            "CVEngineServer::IsGenericPrecached(char const*) const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EA00, byte_offset=80, symbol=_ZNK14CVEngineServer18IsGenericPrecachedEPKc
+                "linux64"  "10"
+            }
+            "CVEngineServer::IsInCommentaryMode()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8D970, byte_offset=688, symbol=_ZN14CVEngineServer18IsInCommentaryModeEv
+                "linux64"  "86"
+            }
+            "CVEngineServer::IsInEditMode()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8D960, byte_offset=24, symbol=_ZN14CVEngineServer12IsInEditModeEv
+                "linux64"  "3"
+            }
+            "CVEngineServer::IsInternalBuild()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8D980, byte_offset=736, symbol=_ZN14CVEngineServer15IsInternalBuildEv
+                "linux64"  "92"
+            }
+            "CVEngineServer::IsLowViolence()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CD40, byte_offset=816, symbol=_ZN14CVEngineServer13IsLowViolenceEv
+                "linux64"  "102"
+            }
+            "CVEngineServer::IsMapValid(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8D930, byte_offset=8, symbol=_ZN14CVEngineServer10IsMapValidEPKc
+                "linux64"  "1"
+            }
+            "CVEngineServer::IsModelPrecached(char const*) const"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EA40, byte_offset=64, symbol=_ZNK14CVEngineServer16IsModelPrecachedEPKc
+                "linux64"  "8"
+            }
+            "CVEngineServer::IsPaused()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DA50, byte_offset=640, symbol=_ZN14CVEngineServer8IsPausedEv
+                "linux64"  "80"
+            }
+            "CVEngineServer::IsPlayerNameLocked(edict_t const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8ECA0, byte_offset=960, symbol=_ZN14CVEngineServer18IsPlayerNameLockedEPK7edict_t
+                "linux64"  "120"
+            }
+            "CVEngineServer::LightStyle(int, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E6B0, byte_offset=312, symbol=_ZN14CVEngineServer10LightStyleEiPKc
+                "linux64"  "39"
+            }
+            "CVEngineServer::LoadAdjacentEnts(char const*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CD20, byte_offset=544, symbol=_ZN14CVEngineServer16LoadAdjacentEntsEPKcS1_
+                "linux64"  "68"
+            }
+            "CVEngineServer::LoadGameState(char const*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CD10, byte_offset=536, symbol=_ZN14CVEngineServer13LoadGameStateEPKcb
+                "linux64"  "67"
+            }
+            "CVEngineServer::LockNetworkStringTables(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E500, byte_offset=424, symbol=_ZN14CVEngineServer23LockNetworkStringTablesEb
+                "linux64"  "53"
+            }
+            "CVEngineServer::LogPrint(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CDC0, byte_offset=576, symbol=_ZN14CVEngineServer8LogPrintEPKc
+                "linux64"  "72"
+            }
+            "CVEngineServer::MessageEnd()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x919D0, byte_offset=352, symbol=_ZN14CVEngineServer10MessageEndEv
+                "linux64"  "44"
+            }
+            "CVEngineServer::Message_DetermineMulticastRecipients(bool, Vector const&, CBitVec<255>&)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E690, byte_offset=328, symbol=_ZN14CVEngineServer36Message_DetermineMulticastRecipientsEbRK6VectorR7CBitVecILi255EE
+                "linux64"  "41"
+            }
+            "CVEngineServer::MultiplayerEndGame()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DA90, byte_offset=768, symbol=_ZN14CVEngineServer18MultiplayerEndGameEv
+                "linux64"  "96"
+            }
+            "CVEngineServer::NotifyEdictFlagsChange(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E410, byte_offset=704, symbol=_ZN14CVEngineServer22NotifyEdictFlagsChangeEi
+                "linux64"  "88"
+            }
+            "CVEngineServer::PEntityOfEntIndex(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EC60, byte_offset=152, symbol=_ZN14CVEngineServer17PEntityOfEntIndexEi
+                "linux64"  "19"
+            }
+            "CVEngineServer::ParseFile(char const*, char*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E4F0, byte_offset=448, symbol=_ZN14CVEngineServer9ParseFileEPKcPci
+                "linux64"  "56"
+            }
+            "CVEngineServer::PlaybackTempEntity(IRecipientFilter&, float, void const*, SendTable const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8D3B0, byte_offset=488, symbol=_ZN14CVEngineServer18PlaybackTempEntityER16IRecipientFilterfPKvPK9SendTablei
+                "linux64"  "61"
+            }
+            "CVEngineServer::PrecacheDecal(char const*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8F090, byte_offset=48, symbol=_ZN14CVEngineServer13PrecacheDecalEPKcb
+                "linux64"  "6"
+            }
+            "CVEngineServer::PrecacheGeneric(char const*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8F040, byte_offset=56, symbol=_ZN14CVEngineServer15PrecacheGenericEPKcb
+                "linux64"  "7"
+            }
+            "CVEngineServer::PrecacheModel(char const*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EA70, byte_offset=32, symbol=_ZN14CVEngineServer13PrecacheModelEPKcb
+                "linux64"  "4"
+            }
+            "CVEngineServer::PrecacheSentenceFile(char const*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EA60, byte_offset=40, symbol=_ZN14CVEngineServer20PrecacheSentenceFileEPKcb
+                "linux64"  "5"
+            }
+            "CVEngineServer::PvAllocEntPrivateData(long)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E8C0, byte_offset=184, symbol=_ZN14CVEngineServer21PvAllocEntPrivateDataEl
+                "linux64"  "23"
+            }
+            "CVEngineServer::RemoveEdict(edict_t*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E8F0, byte_offset=176, symbol=_ZN14CVEngineServer11RemoveEdictEP7edict_t
+                "linux64"  "22"
+            }
+            "CVEngineServer::ResetPVS(unsigned char*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E4D0, byte_offset=464, symbol=_ZN14CVEngineServer8ResetPVSEPhi
+                "linux64"  "58"
+            }
+            "CVEngineServer::SaveAllocMemory(unsigned long, unsigned long)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DA10, byte_offset=200, symbol=_ZN14CVEngineServer15SaveAllocMemoryEmm
+                "linux64"  "25"
+            }
+            "CVEngineServer::SaveFreeMemory(void*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DA20, byte_offset=208, symbol=_ZN14CVEngineServer14SaveFreeMemoryEPv
+                "linux64"  "26"
+            }
+            "CVEngineServer::SentenceGroupIndexFromName(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E750, byte_offset=264, symbol=_ZN14CVEngineServer26SentenceGroupIndexFromNameEPKc
+                "linux64"  "33"
+            }
+            "CVEngineServer::SentenceGroupNameFromIndex(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E740, byte_offset=272, symbol=_ZN14CVEngineServer26SentenceGroupNameFromIndexEi
+                "linux64"  "34"
+            }
+            "CVEngineServer::SentenceGroupPick(int, char*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E860, byte_offset=232, symbol=_ZN14CVEngineServer17SentenceGroupPickEiPci
+                "linux64"  "29"
+            }
+            "CVEngineServer::SentenceGroupPickSequential(int, char*, int, int, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E7F0, byte_offset=240, symbol=_ZN14CVEngineServer27SentenceGroupPickSequentialEiPciii
+                "linux64"  "30"
+            }
+            "CVEngineServer::SentenceIndexFromName(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E7A0, byte_offset=248, symbol=_ZN14CVEngineServer21SentenceIndexFromNameEPKc
+                "linux64"  "31"
+            }
+            "CVEngineServer::SentenceLength(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E730, byte_offset=280, symbol=_ZN14CVEngineServer14SentenceLengthEi
+                "linux64"  "35"
+            }
+            "CVEngineServer::SentenceNameFromIndex(int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E790, byte_offset=256, symbol=_ZN14CVEngineServer21SentenceNameFromIndexEi
+                "linux64"  "32"
+            }
+            "CVEngineServer::ServerCommand(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EF40, byte_offset=288, symbol=_ZN14CVEngineServer13ServerCommandEPKc
+                "linux64"  "36"
+            }
+            "CVEngineServer::ServerExecute()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E720, byte_offset=296, symbol=_ZN14CVEngineServer13ServerExecuteEv
+                "linux64"  "37"
+            }
+            "CVEngineServer::SetAchievementMgr(IAchievementMgr*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DAB0, byte_offset=792, symbol=_ZN14CVEngineServer17SetAchievementMgrEP15IAchievementMgr
+                "linux64"  "99"
+            }
+            "CVEngineServer::SetAreaPortalState(int, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E4B0, byte_offset=480, symbol=_ZN14CVEngineServer18SetAreaPortalStateEii
+                "linux64"  "60"
+            }
+            "CVEngineServer::SetAreaPortalStates(int const*, int const*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E450, byte_offset=696, symbol=_ZN14CVEngineServer19SetAreaPortalStatesEPKiS1_i
+                "linux64"  "87"
+            }
+            "CVEngineServer::SetDedicatedServerBenchmarkMode(bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x91910, byte_offset=856, symbol=_ZN14CVEngineServer31SetDedicatedServerBenchmarkModeEb
+                "linux64"  "107"
+            }
+            "CVEngineServer::SetFakeClientConVarValue(edict_t*, char const*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8EEA0, byte_offset=672, symbol=_ZN14CVEngineServer24SetFakeClientConVarValueEP7edict_tPKcS3_
+                "linux64"  "84"
+            }
+            "CVEngineServer::SetGamestatsData(CGamestatsData*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DAD0, byte_offset=864, symbol=_ZN14CVEngineServer16SetGamestatsDataEP14CGamestatsData
+                "linux64"  "108"
+            }
+            "CVEngineServer::SetPausedForced(bool, float)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DB80, byte_offset=984, symbol=_ZN14CVEngineServer15SetPausedForcedEbf
+                "linux64"  "123"
+            }
+            "CVEngineServer::SetView(edict_t const*, edict_t const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x909D0, byte_offset=384, symbol=_ZN14CVEngineServer7SetViewEPK7edict_tS2_
+                "linux64"  "48"
+            }
+            "CVEngineServer::SolidMoved(edict_t*, ICollideable*, Vector const*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CDE0, byte_offset=592, symbol=_ZN14CVEngineServer10SolidMovedEP7edict_tP12ICollideablePK6Vectorb
+                "linux64"  "74"
+            }
+            "CVEngineServer::StartQueryCvarValue(edict_t*, char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E330, byte_offset=824, symbol=_ZN14CVEngineServer19StartQueryCvarValueEP7edict_tPKc
+                "linux64"  "103"
+            }
+            "CVEngineServer::StaticDecal(Vector const&, int, int, int, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x91A80, byte_offset=320, symbol=_ZN14CVEngineServer11StaticDecalERK6Vectoriiib
+                "linux64"  "40"
+            }
+            "CVEngineServer::TextMessageGet(char const*)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CDB0, byte_offset=568, symbol=_ZN14CVEngineServer14TextMessageGetEPKc
+                "linux64"  "71"
+            }
+            "CVEngineServer::Time()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8DB50, byte_offset=392, symbol=_ZN14CVEngineServer4TimeEv
+                "linux64"  "49"
+            }
+            "CVEngineServer::TriggerMoved(edict_t*, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8CE00, byte_offset=600, symbol=_ZN14CVEngineServer12TriggerMovedEP7edict_tb
+                "linux64"  "75"
+            }
+            "CVEngineServer::UserMessageBegin(IRecipientFilter*, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVEngineServer, vtable_addr=0x26C790, target=0x8E540, byte_offset=344, symbol=_ZN14CVEngineServer16UserMessageBeginEP16IRecipientFilteri
+                "linux64"  "43"
+            }
+            "CVoiceServer::GetClientListening(int, int)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVoiceServer, vtable_addr=0x2709B0, target=0x180D70, byte_offset=16, symbol=_ZN12CVoiceServer18GetClientListeningEii
+                "linux64"  "2"
+            }
+            "CVoiceServer::SetClientListening(int, int, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVoiceServer, vtable_addr=0x2709B0, target=0x180DE0, byte_offset=24, symbol=_ZN12CVoiceServer18SetClientListeningEiib
+                "linux64"  "3"
+            }
+            "CVoiceServer::SetClientProximity(int, int, bool)"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVoiceServer, vtable_addr=0x2709B0, target=0x180CD0, byte_offset=32, symbol=_ZN12CVoiceServer18SetClientProximityEiib
+                "linux64"  "4"
+            }
+            "CVoiceServer::~CVoiceServer()"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVoiceServer, vtable_addr=0x2709B0, target=0x180D50, byte_offset=0, symbol=_ZN12CVoiceServerD1Ev
+                "linux64"  "0"
+            }
+            "CVoiceServer::~CVoiceServer() [vtable: CVoiceServer]"
+            {
+                "library"  "engine"
+                // linux64: vtable=CVoiceServer, vtable_addr=0x2709B0, target=0x180D60, byte_offset=8, symbol=_ZN12CVoiceServerD0Ev
+                "linux64"  "1"
+            }
+        }
+    }
+}
